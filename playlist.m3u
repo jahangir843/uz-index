@@ -348,7 +348,7 @@ https://mumt06.tangotv.in/qYyB8fXVMKSIX/tracks-v1a1/mono.m3u8
 https://tvsen7.aynaott.com/disney/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Kids", Cartoon Network
-https://stream.ottplus.live/live/cn_sd_abr/index.m3u8
+https://tvsen5.aynaott.com/cartoonnetwork/tracks-v1a1/mono.ts.m3u8?e=1784102579&token=9563d33da06516fd262e9156a110a8d8&u=ee5437a7-c16b-4700-b317-a41b77d5cba9
 
 #EXTINF:-1 group-title="Kids", Discovery Kids
 https://stream.ottplus.live/live/discovery_kids_abr/index.m3u8
@@ -357,10 +357,16 @@ https://stream.ottplus.live/live/discovery_kids_abr/index.m3u8
 https://stream.ottplus.live/live/pogo_sd_abr/index.m3u8
 
 #EXTINF:-1 group-title="Kids", Nick Jr.
-http://202.70.146.135:8000/play/a02n/index.m3u8
+https://tvsen5.aynaott.com/nickjr/tracks-v1a1/mono.ts.m3u8?e=1784102581&token=1a9cf0bc5e79f08de29d345545216d31&u=ee5437a7-c16b-4700-b317-a41b77d5cba9
 
 #EXTINF:-1 group-title="Kids", Nick Bangla
 http://live.balajibroadband.com:3500/live/1341.m3u8
+
+#EXTINF:-1 group-title="Kids", Nicktoons
+https://tvsen5.aynaott.com/nicktoons/tracks-v1a1/mono.ts.m3u8?e=1784102580&token=8eaa14af29c832e9b2b22399a5dfd762&u=ee5437a7-c16b-4700-b317-a41b77d5cba9
+
+#EXTINF:-1 group-title="Kids", Nickelodeon
+https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 
 #EXTINF:-1 group-title="Kids", Motu Patlu
 https://rangdhonulivetv.indiansserials.com/NICK/tracks-v1a1/mono.ts.m3u8
@@ -432,7 +438,7 @@ https://go.skym3u.dev/live/dc9166/9ae42933d0e0086450380e9c6f044e25b05d4e618d2115
 https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/6408f97591ee7861ab0d4839eefdbbee/0.m3u8
 
 #EXTINF:-1 group-title="Movies", Movies Sphere UK
-https://go.skym3u.dev/live/dc9166/en-vtt/index.m3u8
+https://moviesphereuk-samsunguk.amagi.tv/480p-vtt/index.m3u8
 
 #EXTINF:-1 group-title="Movies", The Movie Club
 https://d2tiq0lnb179mp.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gp7rpz72nscfl/2a849a9c-960c-4d2c-a835-5f35b11574f5/4.m3u8
@@ -465,7 +471,7 @@ https://n18syndication.akamaized.net/bpk-tv/History_HD_NW18_MOB/output01/master.
 https://tvsen3.aynaott.com/7mm4pwCy/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Documentary", TLC
-https://tvsen6.aynaott.com/tlc_hd/index.m3u8?e=1784102621&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=032b2c039214b5eb81d1d06aac66a512
+https://tvsen6.aynaott.com/tlc_hd/tracks-v1a1/mono.ts.m3u8?e=1784102621&token=032b2c039214b5eb81d1d06aac66a512&u=ee5437a7-c16b-4700-b317-a41b77d5cba9
 
 #EXTINF:-1 group-title="Documentary", Travel XP
 https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/cbdf454a-70ac-41c9-b3fc-6eeab95baf71/2.m3u8
@@ -644,11 +650,14 @@ https://tvsen5.aynaott.com/espn/tracks-v1a1/mono.ts.m3u8?e=1784102528&token=d701
 #EXTINF:-1 group-title="Sports", Fox Sports Racing US
 http://ftcxowga.zyntras.top/iptv/XM896GLGDHY76Q/19144/index.m3u8
 
+#EXTINF:-1 group-title="Sports", Fox Sports 
+https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports720p.m3u8
+
 #EXTINF:-1 group-title="Sports", Fight Network
 https://amg00966-amg00966c10-amgplt0201.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00966-amg00966c10-amgplt0201/cb5739176573608c84c33878d1f54182847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a8704cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7f7e55413d96ca3b3011c9c2a40fa83439fd501ea87d7598312d374f740949aa38bd714d1e4245293738aa19d71581fbba43bf9eb5cb8dd96683d99622034713f8482a08e85b81b253938d9ecc2be1f937b23450df30619ba1299468872f20330a796932f84d7d4f44a5435aac51b452eb6ecb383f43b71cd0e630cd8af1128ca8c725646db6cd12e6158c2bda310f518cd7bd0b3c3e349643d0a9171a9a284a3a5daac59952485e3fc99364374ae65688970ad8064d725dc37fd804361147a4da39e5ad395997004221ed6ce0e8f532cb0d5ddd7844e239c34521ac970c957005bc9364775f162acc96b22da704acd1e15cf7519cc02f0b127f0e7fce00530ba978761f77de0b80f9da757ff236c1752fda26c6c444a7cc2e72958632e8d16b2a1bf8b1d3e09e2f3c2e9d31369574b707c38cbb3b73ecbf483437b31ce5c216c716a67b50cc466d205094d6efe17dda8066396444609e3b43449557c9cabe0d8d236ab8e12ac64a96896ace7702ac935f444cb25b7bf8493/195/1920x1080_4300000/index.m3u8
 
 #EXTINF:-1 group-title="Sports", NHL Network
-https://nhl-firetv.amagi.tv/playlist1080p.m3u8
+https://aegis-cloudfront-1.tubi.video/1f4cbb33-cb23-40ab-b54b-2965cc551b32/playlist1080p.m3u8
 
 #EXTINF:-1 group-title="Sports", WOF 1
 https://rakutenaa-mainstreammediafreesportsintl-rakuten-t7dc0.amagi.tv/ts-eu-w1-n2/playlist/rakutenAA-mainstreammediafreesportsintl-rakuten/cb5739176573608c84c33878d1f54182847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a87e4cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7aeb45e4c8e3fa6e2011dc17e42fa83439fd501b3d281098341d774f31dc897f18b8214d7e4245293738aa19d71581fbba43bf9eb5cb8dd96683d99622034713f8482a08e85b81b253938d9ecc2be1f937b23450df30619ba1299468872f20330a796932f84d7d4f44a5435aac51b452eb6ecb383f43b71cd0e630cd8af1128ca8c725646db6cd12e6158c2bda310f518cd7bd0b3c3e349643d0a9171a9a284a3a5daac59952485e3fc99364374ae65688970ad8064d725dc37fd804361147a4da39e5ad395997004221ed6ce0e8f532cb0d5ddd7844e239c34521ac970c957005bc9364775f162acc96b22da704acd1e15cf7519cc02f0b127f0e7fce00530ba978761f77de0b80f9da757f1236c1752fda26c6c444a7cc2e72958632e8d16b2a1bf8b1d3e09e2f3c2e9d31369574b707c38cbb3b73ecbf483437b31ce5c216c716a67b50cc466d205094d6efe17dda8066396444609e3b43449557c9cabe0d2d236abd623a46ba9d97a8a6ead28e9a52f50bcbf60e1b5b4/135/848x480_1686360/index.m3u8
@@ -660,6 +669,9 @@ https://tvsen7.aynaott.com/rEBp38Ax/tracks-v1a1/mono.ts.m3u8
 https://xumo-drct-ch812-n4996.fast.nbcuni.com/live/master.m3u8
 
 #EXTINF:-1 group-title="Sports", Ten Sports
+http://45.171.64.30:2000/play/a08m/42598763.m3u8
+
+#EXTINF:-1 group-title="Sports", Cricbuzz Live
 http://45.171.64.30:2000/play/a08m/42598763.m3u8
 
 #----------------------------
