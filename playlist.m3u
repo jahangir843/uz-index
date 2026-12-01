@@ -32,20 +32,26 @@ https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/tracks-v1a1/mono.ts.m3u8?e=17841
 #EXTINF:-1 group-title="Bangla", Boishakhi TV
 https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
 
-#EXTINF:-1 group-title="Bangla", Duronto TV
-https://rangdhonulive.samiulislamabhi.workers.dev/duRANTo/tracks-v1a1/mono.ts.m3u8
-
 #EXTINF:-1 group-title="Bangla", Channel 24
 https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/aljazeera.stream/tracks-v1a1/mono.m3u8?wmsAuthSign=
 
 #EXTINF:-1 group-title="Bangla", Channel i
 https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8
 
-#EXTINF:-1 group-title="Bangla", DBC News
-https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8
+#EXTINF:-1 group-title="Bangla", Channel 16
+http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Bangla", Channel 9
 https://nkafmbewiff.gpcdn.net/tile_7/1080p.m3u8
+
+#EXTINF:-1 group-title="Bangla", Channel S
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/chunks.m3u8
+
+#EXTINF:-1 group-title="Bangla", Duronto TV
+https://rangdhonulive.samiulislamabhi.workers.dev/duRANTo/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 group-title="Bangla", DBC News
+https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8
 
 #EXTINF:-1 group-title="Bangla", Deepto TV
 https://tvsen5.aynaott.com/tK2BNdfsdfsdf/tracks-v1a1/mono.ts.m3u8
@@ -68,35 +74,38 @@ https://tvsen6.aynaott.com/y4mEVZNAbeNWTbd6Z2Pw/index.m3u8
 #EXTINF:-1 group-title="Bangla", Enter TV
 https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="Bangla", Channel S
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/chunks.m3u8
-
 #EXTINF:-1 group-title="Bangla", Global TV
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Bangla", GTV
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8?
 
+#EXTINF:-1 group-title="Bangla", G seriees Drama
+https://vods2.aynaott.com/gseriesDrama/index.m3u8
+
+#EXTINF:-1 group-title="Bangla", Green TV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/chunks.m3u8
+
+#EXTINF:-1 group-title="Bangla", Independent TV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/live-orgin/chsukoff.stream/chunks.m3u8?nimblesessionid=1354416112
+
 #EXTINF:-1 group-title="Bangla", Jamuna TV
 https://tvsen6.aynaott.com/KGdZEdA7qQ43dmPkgk1j/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 group-title="Bangla", Sun Bangla
-http://27.124.71.27/Sun_Bangla/index.m3u8
-
-#EXTINF:-1 group-title="Bangla", Toffee TV
-https://prod-linear-media.toffeelive.com/cdn/live/toffee_drama/1080/1080.m3u8?hdntl=Expires=1795973637~_GO=Generated~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMTBhZDU0Y2ItZWI0NS00ZjA1LWI4NmUtYTRjNjA3NGE1OTdjIn0~Signature=AaVr0udaONYe54ewGOIPUb5Fg-g1Efmoew65RPb9GX50n3K8Pp900ZoJEvJXgIGfXbisb8OCnTzZg7Mbb9dBtw2hHDAH&nocache=1795887243167
-
-#EXTINF:-1 group-title="Bangla", Rongeen TV
-https://fta.ektv.in/live/202/master.m3u8
-
-#EXTINF:-1 group-title="Bangla", Maasranga TV
-https://tvsen5.aynaott.com/maasrangatv/index.m3u8
+#EXTINF:-1 group-title="Bangla", Jago News 24
+https://app.ncare.live/live-orgin/jagonews24.stream/live-orgin/jagonews24.stream/chunks.m3u8
 
 #EXTINF:-1 group-title="Bangla", Mohona TV
 https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/index.m3u8
 
+#EXTINF:-1 group-title="Bangla", Maasranga TV
+https://tvsen5.aynaott.com/maasrangatv/index.m3u8
+
 #EXTINF:-1 group-title="Bangla", My TV
 https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8
+
+#EXTINF:-1 group-title="Bangla", Me TV
+https://iptvbd.live/metv1080/1080.m3u8
 
 #EXTINF:-1 group-title="Bangla", News 24 TV
 https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/tracks-v1a1/mono.ts.m3u8
@@ -104,83 +113,74 @@ https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Bangla", NTV
 https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8
 
-#EXTINF:-1 group-title="Bangla", RTV
-https://tvsen5.aynaott.com/RtvHD/tracks-v1a1/mono.ts.m3u8
-
-#EXTINF:-1 group-title="Bangla", Somoy TV
-https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/1080/1080.m3u8?hdntl=Expires=1795972405~_GO=Generated~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMTBhZDU0Y2ItZWI0NS00ZjA1LWI4NmUtYTRjNjA3NGE1OTdjIn0~Signature=AaVr0ucWjMT_2aXBnGWoZ4q0LR40N6qD82_30LZj85jU4SvgNP3TMygTuYZWiKoN0EHH6CH4r7Dh2YuSeMAUxFfbqCYK&nocache=1795886024018
-
-#EXTINF:-1 group-title="Bangla", Nexus TV
-https://tvsen6.aynaott.com/Epm7WrFa/tracks-v1a1/mono.ts.m3u8
-
-#EXTINF:-1 group-title="Bangla", T Sports
-http://103.175.73.12:8080/live/664/664_0.m3u8
-
-#EXTINF:-1 group-title="Bangla", Independent TV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/live-orgin/chsukoff.stream/chunks.m3u8?nimblesessionid=1354416112
-
 #EXTINF:-1 group-title="Bangla", NRB TV
 https://app.ncare.live/live-orgin/nrb-eu.stream/playlist.m3u8
-
-#EXTINF:-1 group-title="Bangla", SA TV
-https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
-
-#EXTINF:-1 group-title="Bangla", G seriees Drama
-https://vods2.aynaott.com/gseriesDrama/index.m3u8
-
-#EXTINF:-1 group-title="Bangla", Me TV
-https://iptvbd.live/metv1080/1080.m3u8
 
 #EXTINF:-1 group-title="Bangla", Nagorik TV
 https://box.bbaria.net:8083/Nagorik_TV/video.m3u8
 
+#EXTINF:-1 group-title="Bangla", Nexus TV
+https://tvsen6.aynaott.com/Epm7WrFa/tracks-v1a1/mono.ts.m3u8
+
 #EXTINF:-1 group-title="Bangla", News 21 TV
 http://103.190.133.68:1935/news21live/live/playlist.m3u8
+
+#EXTINF:-1 group-title="Bangla", Rongeen TV
+https://fta.ektv.in/live/202/master.m3u8
+
+#EXTINF:-1 group-title="Bangla", RTV
+https://tvsen5.aynaott.com/RtvHD/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Bangla", Rajdhani TV
 https://prod-linear-media.toffeelive.com/cdn/live/rajdhani_tv/1080/1080.m3u8?hdntl=Expires=1795972513~_GO=Generated~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMTBhZDU0Y2ItZWI0NS00ZjA1LWI4NmUtYTRjNjA3NGE1OTdjIn0~Signature=AaVr0ufAfWVvfQygOgMdXm1xCWNBikmQDZjRKzwrVKo7w8vvwbaOZwvcAGYxsc0GQYp0ZKLVp41gnPGVxiixsJ-tY40K&nocache=1795886118741
 
-#EXTINF:-1 group-title="Bangla", Green TV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/chunks.m3u8
+#EXTINF:-1 group-title="Bangla", Sun Bangla
+http://27.124.71.27/Sun_Bangla/index.m3u8
 
-#EXTINF:-1 group-title="Bangla", Jago News 24
-https://app.ncare.live/live-orgin/jagonews24.stream/live-orgin/jagonews24.stream/chunks.m3u8
+#EXTINF:-1 group-title="Bangla", Somoy TV
+https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/1080/1080.m3u8?hdntl=Expires=1795972405~_GO=Generated~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMTBhZDU0Y2ItZWI0NS00ZjA1LWI4NmUtYTRjNjA3NGE1OTdjIn0~Signature=AaVr0ucWjMT_2aXBnGWoZ4q0LR40N6qD82_30LZj85jU4SvgNP3TMygTuYZWiKoN0EHH6CH4r7Dh2YuSeMAUxFfbqCYK&nocache=1795886024018
 
-#EXTINF:-1 group-title="Bangla", Jalsha Bangla TV
-https://dish.porosh.com.bd/hls/jalshabangla.m3u8
+#EXTINF:-1 group-title="Bangla", SA TV
+https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
 
-#EXTINF:-1 group-title="Bangla", Rupashi Bangla TV
+#EXTINF:-1 group-title="Bangla", T Sports
 http://103.175.73.12:8080/live/664/664_0.m3u8
 
-#EXTINF:-1 group-title="Bangla", Sony AATH
+#----------------------------
+# Hindi / Indian Bangla
+#----------------------------
+#EXTINF:-1 group-title="Indian Bangla", Jalsha Bangla TV
+https://dish.porosh.com.bd/hls/jalshabangla.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla", Rupashi Bangla TV
+http://103.175.73.12:8080/live/664/664_0.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla", Sony AATH
 https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
 
-#EXTINF:-1 group-title="Bangla", Star Jalsha
+#EXTINF:-1 group-title="Indian Bangla", Star Jalsha
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 
-#EXTINF:-1 group-title="Bangla", Zee Bangla HD
+#EXTINF:-1 group-title="Indian Bangla", Zee Bangla HD
 https://yupptvcatchupire.yuppcdn.net/preview/zeebangla/2500.m3u8
 
-#EXTINF:-1 group-title="Bangla", Amar Bangla Digital
+#EXTINF:-1 group-title="Indian Bangla", Amar Bangla Digital
 http://115.187.41.216:8080/hls/amardigital/index.m3u8
 
-#EXTINF:-1 group-title="Bangla", Bangla Plus
+#EXTINF:-1 group-title="Indian Bangla", Bangla Plus
 https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
 
-#EXTINF:-1 group-title="Bangla", Color Bangla
+#EXTINF:-1 group-title="Indian Bangla", Color Bangla
 https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8
 
-#EXTINF:-1 group-title="Bangla", Enterr 10 Bangla
+#EXTINF:-1 group-title="Indian Bangla", Enterr 10 Bangla
 https://mumt07.tangotv.in/zHjX9OFlENTERR10BANGLA/index.m3u8
 
-#EXTINF:-1 group-title="Bangla", Star Bangla
+#EXTINF:-1 group-title="Indian Bangla", Star Bangla
 http://103.151.60.162:2122/play/a0f5/index.m3u8
 
-#EXTINF:-1 group-title="Bangla", ETV Cinema
+#EXTINF:-1 group-title="Indian Bangla", ETV Cinema
 https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-
-#EXTINF:-1 group-title="Bangla", Channel 16
-http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8
 
 #----------------------------
 # Hindi / Indian General
@@ -205,9 +205,6 @@ https://stream.ottplus.live/live/sub_hd_abr/index.m3u8
 
 #EXTINF:-1 group-title="Hindi", SONY PAL
 http://59.103.38.46:8000/play/a0ac/index.m3u8
-
-#EXTINF:-1 group-title="Hindi", Sony YAY
-https://prod-linear-media.toffeelive.com/cdn/live/sonyyay/576/576.m3u8?hdntl=Expires=1795974048~_GO=Generated~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMTBhZDU0Y2ItZWI0NS00ZjA1LWI4NmUtYTRjNjA3NGE1OTdjIn0~Signature=AaVr0udjtZ4k647I6_ukX-ROdIt7TL2j5PDBwpz2_kfZy8UZYqPLO5cEgPt-xv_d8uQIisXHNkvd2aXyOxpaf3o5zMYF&nocache=1795887649033
 
 #EXTINF:-1 group-title="Hindi", Sony Max
 https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
@@ -338,9 +335,6 @@ https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/ts-eu-w1-n2/pla
 #EXTINF:-1 group-title="Music", Music India
 https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8
 
-#EXTINF:-1 group-title="Music", MK Six
-https://mumt06.tangotv.in/qYyB8fXVMKSIX/tracks-v1a1/mono.m3u8
-
 #----------------------------
 # Kids
 #----------------------------
@@ -376,6 +370,9 @@ https://rangdhonulivetv.indiansserials.com/SONICBANGLA/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Kids", GOPAL BHAR 
 https://live20.bozztv.com/giatvplayout7/giatv-209611/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 group-title="Hindi", Sony YAY
+https://prod-linear-media.toffeelive.com/cdn/live/sonyyay/576/576.m3u8?hdntl=Expires=1795974048~_GO=Generated~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMTBhZDU0Y2ItZWI0NS00ZjA1LWI4NmUtYTRjNjA3NGE1OTdjIn0~Signature=AaVr0udjtZ4k647I6_ukX-ROdIt7TL2j5PDBwpz2_kfZy8UZYqPLO5cEgPt-xv_d8uQIisXHNkvd2aXyOxpaf3o5zMYF&nocache=1795887649033
 
 #----------------------------
 # Movies
