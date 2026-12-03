@@ -164,21 +164,6 @@ https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/tracks-v1a1/mono.ts.m3u8
 #----------------------------
 # Hindi / Indian Bangla
 #----------------------------
-#EXTINF:-1 group-title="Indian Bangla", Jalsha Bangla TV
-https://dish.porosh.com.bd/hls/jalshabangla.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla", Rupashi Bangla TV
-http://103.175.73.12:8080/live/664/664_0.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla", Sony AATH
-https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla", Star Jalsha
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla", Zee Bangla HD
-https://yupptvcatchupire.yuppcdn.net/preview/zeebangla/2500.m3u8
-
 #EXTINF:-1 group-title="Indian Bangla", Amar Bangla Digital
 http://115.187.41.216:8080/hls/amardigital/index.m3u8
 
@@ -191,11 +176,26 @@ https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8
 #EXTINF:-1 group-title="Indian Bangla", Enterr 10 Bangla
 https://mumt07.tangotv.in/zHjX9OFlENTERR10BANGLA/index.m3u8
 
+#EXTINF:-1 group-title="Indian Bangla", ETV Cinema
+https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+
+#EXTINF:-1 group-title="Indian Bangla", Jalsha Bangla TV
+https://dish.porosh.com.bd/hls/jalshabangla.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla", Rupashi Bangla TV
+http://103.175.73.12:8080/live/664/664_0.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla", Sony AATH
+https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla", Star Jalsha
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
+
 #EXTINF:-1 group-title="Indian Bangla", Star Bangla
 http://103.151.60.162:2122/play/a0f5/index.m3u8
 
-#EXTINF:-1 group-title="Indian Bangla", ETV Cinema
-https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 group-title="Indian Bangla", Zee Bangla HD
+https://yupptvcatchupire.yuppcdn.net/preview/zeebangla/2500.m3u8
 
 #----------------------------
 # Hindi / Indian General
