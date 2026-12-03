@@ -2,11 +2,17 @@
 #----------------------------
 # Bangla TV
 #----------------------------
+#EXTINF:-1 group-title="Bangla", Ayna TV
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 group-title="Bangla", BTV
 https://nkafmbewiff.gpcdn.net/tile_2/360p.m3u8
 
 #EXTINF:-1 group-title="Bangla", BTV CTG
 https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 group-title="Bangla", Bisso Bangla24
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/biswabanglatv.stream/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Bangla", Bangla TV
 https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/tracks-v1a1/mono.ts.m3u8?e=1784102569&token=fb1f6e0c49c7406611ea2bbd605ed275&u=ee5437a7-c16b-4700-b317-a41b77d5cba9
@@ -33,7 +39,10 @@ https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/tracks-v1a1/mono.ts.m3u8?e=17841
 https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
 
 #EXTINF:-1 group-title="Bangla", Channel 24
-https://tvsen6.aynaott.com/YrVDF8gu/index.m3u8
+https://tvsen6.aynaott.com/YrVDF8gujkdh/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 group-title="Bangla", Channel 1
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Bangla", Channel i
 https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8
@@ -41,14 +50,20 @@ https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8
 #EXTINF:-1 group-title="Bangla", Channel 16
 http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 group-title="Bangla", Channel 52
+https://tvsen6.aynaott.com/channel52/tracks-v1a1/mono.ts.m3u8
+
 #EXTINF:-1 group-title="Bangla", Channel 9
 https://nkafmbewiff.gpcdn.net/tile_7/1080p.m3u8
 
 #EXTINF:-1 group-title="Bangla", Channel S
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/chunks.m3u8?nimblesessionid=1358674997
 
 #EXTINF:-1 group-title="Bangla", Duronto TV
 https://tvsen6.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.m3u8
+
+#EXTINF:-1 group-title="Bangla", Deshe Bedeshe
+https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
 
 #EXTINF:-1 group-title="Bangla", DBC News
 https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8
@@ -87,7 +102,7 @@ https://vods2.aynaott.com/gseriesDrama/index.m3u8
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8
 
 #EXTINF:-1 group-title="Bangla", Independent TV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/live-orgin/chsukoff.stream/chunks.m3u8?nimblesessionid=1354416112
+https://tvsen6.aynaott.com/Wef2Vj67njeYGDqQNFB9/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Bangla", Jamuna TV
 https://tvsen6.aynaott.com/KGdZEdA7qQ43dmPkgk1j/tracks-v1a1/mono.ts.m3u8
@@ -132,7 +147,7 @@ https://fta.ektv.in/live/202/master.m3u8
 https://tvsen5.aynaott.com/RtvHD/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Bangla", Rajdhani TV
-https://prod-linear-media.toffeelive.com/cdn/live/rajdhani_tv/1080/1080.m3u8?hdntl=Expires=1795972513~_GO=Generated~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMTBhZDU0Y2ItZWI0NS00ZjA1LWI4NmUtYTRjNjA3NGE1OTdjIn0~Signature=AaVr0ufAfWVvfQygOgMdXm1xCWNBikmQDZjRKzwrVKo7w8vvwbaOZwvcAGYxsc0GQYp0ZKLVp41gnPGVxiixsJ-tY40K&nocache=1795886118741
+https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv_720/index.m3u8
 
 #EXTINF:-1 group-title="Bangla", Sun Bangla
 http://27.124.71.27/Sun_Bangla/index.m3u8
@@ -144,7 +159,7 @@ https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8
 https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
 
 #EXTINF:-1 group-title="Bangla", T Sports
-http://103.175.73.12:8080/live/664/664_0.m3u8
+https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/tracks-v1a1/mono.ts.m3u8
 
 #----------------------------
 # Hindi / Indian Bangla
@@ -240,7 +255,7 @@ https://ddash74r36xqp.cloudfront.net/master.m3u8
 https://s3.ideationtec.live/GEO_Entertainment/GEO_Entertainment.m3u8
 
 #EXTINF:-1 group-title="Hindi", Star Plus
-http://103.151.60.162:2122/play/a0fo/index.m3u8
+https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunklist.m3u8
 
 #EXTINF:-1 group-title="Hindi", Zee Anmol
 https://rgkkw.live/live/live/1Aoen7elp5/IgMJ60tmAa/203.m3u8#skym3u.dev.m3u8
@@ -249,10 +264,10 @@ https://rgkkw.live/live/live/1Aoen7elp5/IgMJ60tmAa/203.m3u8#skym3u.dev.m3u8
 https://prod-linear-media.toffeelive.com/cdn/live/zee_cafe_hd/576/576.m3u8
 
 #EXTINF:-1 group-title="Hindi", MTV India
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/chunklist_b1928000.m3u8
 
 #EXTINF:-1 group-title="Hindi", Colors Cineplex
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
+https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8
 
 #EXTINF:-1 group-title="Hindi", SONY PIX HD
 https://allinonereborn2.online/livtest3/stream_proxy.php?url=https%3A%2F%2Fallinonereborn2.online%2Fsony-new%2Fplaylists%2Fsony_pix_hd.m3u8
@@ -289,9 +304,6 @@ https://183.giatvcdn.com/giatvplayout7/giatv-209587/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Music", 9XM
 https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8
-
-#EXTINF:-1 group-title="Music", MTV
-https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8
 
 #EXTINF:-1 group-title="Music", B4U Music
 https://drk6xq0vhn.gpcdn.net/live/b4u_music_abr/index.m3u8
@@ -380,11 +392,14 @@ https://prod-linear-media.toffeelive.com/cdn/live/sonyyay/576/576.m3u8?hdntl=Exp
 #----------------------------
 # Movies
 #----------------------------
+#EXTINF:-1 group-title="Bangla", FX TV
+https://tvsen3.aynaott.com/jTqkTE8W/tracks-v1a1/mono.ts.m3u8
+
 #EXTINF:-1 group-title="Bangla", Toffe Movies
 https://prod-linear-media.toffeelive.com/cdn/live/toffee_movie/1080/1080.m3u8?hdntl=Expires=1795973719~_GO=Generated~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMTBhZDU0Y2ItZWI0NS00ZjA1LWI4NmUtYTRjNjA3NGE1OTdjIn0~Signature=AaVr0ue3voLYbOVGsYnGAdoh3mHRSX-CMLgJnDQht3_UKwVprQ1PB_1jTaub4XDRaGtSdUHhw5oVPGWdzuPIeG62wbUC&nocache=1795887328313
 
 #EXTINF:-1 group-title="Bangla", Movie Bangla
-https://prod-linear-media.toffeelive.com/cdn/live/movie_bangla/1080/1080.m3u8?hdntl=Expires=1795973563~_GO=Generated~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMTBhZDU0Y2ItZWI0NS00ZjA1LWI4NmUtYTRjNjA3NGE1OTdjIn0~Signature=AaVr0ucmpO4j71eGfvdwi6JaeYn002VA_9ISCzM50IZt8RbGwb2be_2swGN2wvaEtfhdFg6s-_6BzmzauVSmpj-UCQAO&nocache=1795887167921
+http://alvetv.com/moviebanglatv/8080/index.m3u8
 
 #EXTINF:-1 group-title="Bangla", Zee Cinema
 https://j6nfugukcl.gpcdn.net/tile_5/1080p.m3u8
@@ -459,7 +474,7 @@ https://go.skym3u.dev/live/dc9166/dedc21a692839444b9d2baaf7943096c8e9c1270db4c3b
 https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/1080p-en-cc/index.m3u8
 
 #EXTINF:-1 group-title="Documentary", Discovery Science
-https://drk6xq0vhn.gpcdn.net/live/discovery_science_abr/index.m3u8
+https://tvsen3.aynaott.com/Zht5VqBb/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Documentary", Discovery
 https://drk6xq0vhn.gpcdn.net/live/discovery_sd_abr/index.m3u8
@@ -498,7 +513,7 @@ https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg008
 https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/ts-eu-w1-n2/playlist/amg00861-terninternation-inwonder-samsungau/cb5739176573608c84c33878d1f54182847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a8704cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7fbb75a10da6cf5e2011c9c2a41fa83439fd501b3d3d70f83478025a31795c1f98282188be4245293738aa19d71581fbba43bf9eb5cb8dd96683d99622034713f8482a08e85b81b253938d9ecc2be1f937b23450df30619ba1299468872f20330a796932f84d7d4f44a5435aac51b452eb6ecb383f43b71cd0e630cd8af1128ca8c725646db6cd12e6158c2bda310f518cd7bd0b3c3e349643d0a9171a9a284a3a5daac59952485e3fc99364374ae65688970ad8064d725dc37fd804361147a4da39e5ad395997004221ed6ce0e8f532cb0d5ddd7844e239c34521ac970c957005bc9364775f162acc96b22da704acd1e15cf7519cc02f0b127f0e7fce00530ba978761f77de0b80f9da757ff236c1752fda26c6c444a7cc2e72958632e8d16b2a1bf8b1d3e09e2f3c2e9d31369574b707c38cbb3b73ecbf483437b31ce5c216c716a67b50cc466d205094d6efe17dda8066396444609e3b43449557c9cabe0d1d636ab8716ac64a9278683995846264ab81436124385b138/101/1920x1080_6332040/index.m3u8
 
 #EXTINF:-1 group-title="Documentary", Nat Geo Wild
-http://iptv.prosto.tv:7000/ch83/video.m3u8
+https://tvsen3.aynaott.com/7mm4pwCy/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Documentary", Wild Planet
 https://d1h8whhtg5u7om.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3u3ceovu5thv6/WildPlanet_GB.m3u8
@@ -510,10 +525,10 @@ https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
 https://ptravelhls.persiana.live/hls/stream.m3u8
 
 #EXTINF:-1 group-title="Documentary", Discovery Turbo
-https://drk6xq0vhn.gpcdn.net/live/discovery_turbo_abr/live/discovery_turbo_480/chunks.m3u8
+https://tvsen3.aynaott.com/9tYGMmMS/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Documentary", TLC
-https://drk6xq0vhn.gpcdn.net/live/tlc_hd_abr/index.m3u8
+https://tvsen3.aynaott.com/EJagkNL2/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Documentary", Food Network
 https://tvsen3.aynaott.com/7hm4TfVp/index.m3u8
@@ -529,9 +544,6 @@ https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_
 
 #EXTINF:-1 group-title="Documentary", Adventure Earth
 https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="Documentary", Alone
-https://d3181anftsyl2u.cloudfront.net/v1/aenetworks_alone_1/samsungheadend_us/V00000002/18000/HLS/playlist_vtt_20261013T134051.m3u8
 
 #EXTINF:-1 group-title="Documentary", Amazing Discoveries TV
 https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/playlist.m3u8
@@ -550,6 +562,9 @@ https://amg00718-outdoorchannela-outdoortvnz-samsungnz-lylq4.amagi.tv/ts-eu-w1-n
 #----------------------------
 #EXTINF:-1 group-title="Religion", Islamic TV
 https://prod-linear-media.toffeelive.com/cdn/live/islamic_tv/576/576.m3u8?hdntl=Expires=1795973409~_GO=Generated~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiMTBhZDU0Y2ItZWI0NS00ZjA1LWI4NmUtYTRjNjA3NGE1OTdjIn0~Signature=AaVr0ufNGsy05fA0G3w3Wg1u1TJcR4Rr2TWrBCtlfWYbS-Dalc7yCFYzwFK1XNriffa4qNA1z_gb4fM52OET3M1K5LMB&nocache=1795887014082
+
+#EXTINF:-1 group-title="Religion", Iqra Bangla
+https://tvsen3.aynaott.com/EuEy5mBW/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Religion", Al Quran Al Kareem TV
 https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
@@ -606,7 +621,7 @@ https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 # Sports
 #----------------------------
 #EXTINF:-1 group-title="Sports", T Sports HD
-https://live-us1.thaimomo.com/live-as/chtsport-1/chunklist_w598171270.m3u8
+https://tvsen5.aynaott.com/TnMn5kZz8/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Sports", Star Sports 1
 https://flussonic.defineatoz.com/Starsports1/tracks-v1a1/mono.m3u8
@@ -702,7 +717,7 @@ https://tvsen6.aynaott.com/cnn/index.m3u8?e=1784102537&u=ee5437a7-c16b-4700-b317
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 
 #EXTINF:-1 group-title="News", Al Jazeera
-https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/aljazeera.stream/tracks-v1a1/mono.m3u8?wmsAuthSign=
+https://live-hls-apps-aje-fa.getaj.net/AJE/02.m3u8
 
 #EXTINF:-1 group-title="News", BBC News
 https://tvsen1.aynaott.com/shn6jGTk/index.m3u8
