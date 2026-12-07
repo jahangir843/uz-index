@@ -32,6 +32,9 @@ https://tvsen6.aynaott.com/da6WMXAk/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Bangla", Bangla Vision
 https://tvsen5.aynaott.com/banglavision/index.m3u8
 
+#EXTINF:-1 group-title="Bangla", Bangla TV
+https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd_720/index.m3u8
+
 #EXTINF:-1 group-title="Bangla", Bijoy TV
 https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/tracks-v1a1/mono.ts.m3u8?e=1784102572&token=e11a2b199c36c7359982e55ec018196d&u=ee5437a7-c16b-4700-b317-a41b77d5cba9
 
@@ -39,7 +42,7 @@ https://tvsen6.aynaott.com/N8Xbo5vdwVU6sF43RsW0/tracks-v1a1/mono.ts.m3u8?e=17841
 https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8
 
 #EXTINF:-1 group-title="Bangla", Channel 24
-https://tvsen6.aynaott.com/YrVDF8gujkdh/tracks-v1a1/mono.ts.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/channel_24_720/index.m3u8
 
 #EXTINF:-1 group-title="Bangla", Channel 1
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/tracks-v1a1/mono.m3u8
@@ -57,7 +60,7 @@ https://tvsen6.aynaott.com/channel52/tracks-v1a1/mono.ts.m3u8
 https://nkafmbewiff.gpcdn.net/tile_7/1080p.m3u8
 
 #EXTINF:-1 group-title="Bangla", Channel S
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/chunks.m3u8?nimblesessionid=1358674997
+https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd_720/index.m3u8
 
 #EXTINF:-1 group-title="Bangla", Duronto TV
 https://tvsen6.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.m3u8
@@ -90,7 +93,7 @@ https://tvsen6.aynaott.com/y4mEVZNAbeNWTbd6Z2Pw/index.m3u8
 https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Bangla", Global TV
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/Global-tv.stream/tracks-v1a1/mono.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd_720/index.m3u8
 
 #EXTINF:-1 group-title="Bangla", GTV
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8?
@@ -197,6 +200,9 @@ http://103.151.60.162:2122/play/a0f5/index.m3u8
 #EXTINF:-1 group-title="Indian Bangla", Zee Bangla HD
 https://tvsen6.aynaott.com/ZeeBangla/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 group-title="Indian Bangla", Zee Bangla Cinema
+https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z_720/index.m3u8
+
 #----------------------------
 # Hindi / Indian General
 #----------------------------
@@ -240,10 +246,10 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b262
 https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunklist.m3u8
 
 #EXTINF:-1 group-title="Hindi", SONY SAB HD
-https://stream.ottplus.live/live/sub_hd_abr/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y_720/index.m3u8
 
 #EXTINF:-1 group-title="Hindi", Sony Entertainment TV
-https://drk6xq0vhn.gpcdn.net/live/sony_ent_hd_abr/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/sony_k7nm9px2qw4vz8a_720/index.m3u8
 
 #EXTINF:-1 group-title="Hindi", SONY PAL
 http://59.103.38.46:8000/play/a0ac/index.m3u8
@@ -258,7 +264,7 @@ https://prod-linear-media.toffeelive.com/cdn/live/sonymax_2/576/576.m3u8?hdntl=E
 http://103.114.11.37:8081/StarGold/index.m3u8
 
 #EXTINF:-1 group-title="Hindi", SONY PIX HD
-https://allinonereborn2.online/livtest3/stream_proxy.php?url=https%3A%2F%2Fallinonereborn2.online%2Fsony-new%2Fplaylists%2Fsony_pix_hd.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m_720/index.m3u8
 
 #EXTINF:-1 group-title="Hindi", Star Plus 
 https://footfytv.pro/proxy/direct?url=http://livetv.akr4m.com:8080/bdtv/restrem/62.m3u8
@@ -294,7 +300,7 @@ https://drk6xq0vhn.gpcdn.net/live/zee_bollywood_abr/index.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-209587/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Music", B4U Music
-https://drk6xq0vhn.gpcdn.net/live/b4u_music_abr/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/b4u_music_720/index.m3u8
 
 #EXTINF:-1 group-title="Music", Dhoom Music Bangla
 https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/index.m3u8
@@ -402,7 +408,7 @@ https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/
 https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 
 #EXTINF:-1 group-title="Movies", Bangla Cinema
-http://103.151.60.162:2122/play/a02m/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/movie_bangla_720/index.m3u8
 
 #EXTINF:-1 group-title="Movies", Colors Bangla Cinema
 http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8
@@ -663,7 +669,7 @@ https://flussonic.defineatoz.com/Starsports1/tracks-v1a1/mono.m3u8
 https://tvsen7.aynaott.com/ssport2hd/index.m3u8
 
 #EXTINF:-1 group-title="Sports", Sony Ten 1
-https://drk6xq0vhn.gpcdn.net/live/ten_1_hd_720/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v_720/index.m3u8
 
 #EXTINF:-1 group-title="Sports", Sony Ten 2
 https://stream.ottplus.live/live/ten_2_hd_abr/live/ten_2_hd_720/index.m3u8
