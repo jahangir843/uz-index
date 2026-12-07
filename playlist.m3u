@@ -159,7 +159,7 @@ http://27.124.71.27/Sun_Bangla/index.m3u8
 https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8
 
 #EXTINF:-1 group-title="Bangla", SA TV
-https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8
+https://tvsen5.aynaott.com/TnMn5kZz8/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Bangla", T Sports
 https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/tracks-v1a1/mono.ts.m3u8
@@ -657,7 +657,7 @@ https://aegis-cloudfront-1.tubi.video/1f4cbb33-cb23-40ab-b54b-2965cc551b32/playl
 https://cdn1.ayitistream.com/NBATV/index.m3u8
 
 #EXTINF:-1 group-title="Sports", PTV Sports
-https://tvsen7.aynaott.com/zY3hJ7pQ2vM5gD8s/index.m3u8?e=1784102651&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&ip=52.157.32.49&token=258517a6abcacd20116947f2c3132059
+http://103.16.24.4:8083/4.m3u8
 
 #EXTINF:-1 group-title="Sports", Red Bull TV 
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
@@ -672,7 +672,7 @@ https://tvsen7.aynaott.com/ssport2hd/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v_720/index.m3u8
 
 #EXTINF:-1 group-title="Sports", Sony Ten 2
-https://stream.ottplus.live/live/ten_2_hd_abr/live/ten_2_hd_720/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q_720/index.m3u8
 
 #EXTINF:-1 group-title="Sports", T Sports HD
 https://tvsen5.aynaott.com/TnMn5kZz8/tracks-v1a1/mono.ts.m3u8
