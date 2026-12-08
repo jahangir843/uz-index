@@ -141,7 +141,7 @@ https://box.bbaria.net:8083/Nagorik_TV/video.m3u8
 https://tvsen6.aynaott.com/Epm7WrFa/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Bangla", News 21 TV
-https://tvsen6.aynaott.com/Epm7WrFa/tracks-v1a1/mono.ts.m3u8
+http://103.190.133.68:1935/news21live/live/playlist.m3u8
 
 #EXTINF:-1 group-title="Bangla", Rongeen TV
 https://fta.ektv.in/live/202/master.m3u8
