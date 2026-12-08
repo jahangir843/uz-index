@@ -80,6 +80,9 @@ https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/tracks-v1a1/mono.ts.m3u8?e=17841
 #EXTINF:-1 group-title="Bangla", Doyel TV
 https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8
 
+#EXTINF:-1 group-title="Bangla", Drama 24
+https://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8
+
 #EXTINF:-1 group-title="Bangla", Ekattor TV
 https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8
 
@@ -185,6 +188,9 @@ https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnt
 #EXTINF:-1 group-title="Indian Bangla", Jalsha Bangla TV
 https://dish.porosh.com.bd/hls/jalshabangla.m3u8
 
+#EXTINF:-1 group-title="Indian Bangla", News 18 Bangla
+https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/playlist/amg01448-samsungin-news18bangla-samsungin/cb5739176573608c84c33878d1f24682847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a87e4cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7f6e60f408a3ff4e0011e962e4cfa83439fd501ea82dc5f83168073f3109995f38fd7458ae4245293738aa19d71581fbba43bf9eb5cb8dd96683d99622034713f8482a08e85b81b253938d9ecc2be1f937b23450df30619ba1299468872f20330a796932f84d7d4f44a5435aac51b452eb6ecb383f43b71cd0e630cd8af1128ca8c725646db6cd12e6158c2bda310f518cd7bd0b3c3e349643d0a9171a9a284a3a5daac59952485e3fc99364374ae65688970ad8064d725dc37fd804361147a4da39e5ad395997004221ed6ce0e8f532cb0d5ddd7844e239c34521ac970c957005bc9364775f162acc96b22da704acd1e15cf7519cc02f0b127f0e7fce00530ba978761f77de0b80f9da757f1236c1752fda26c6c444a7cc2e72958632e8d16b2a1bf8b1d3e09e2f3c2e9d31369574b707c38cbb3b73ecbf483437b31ce5c216c716a67b50cc466d205094d6efe17dda8066396444609e3b43449557c9ca9e861e63d16c40d1963bcb0230d474343a50f582596491c47/9/1920x1080_2790000/index.m3u8
+
 #EXTINF:-1 group-title="Indian Bangla", Rupashi Bangla TV
 http://103.175.73.12:8080/live/664/664_0.m3u8
 
@@ -214,6 +220,9 @@ https://manatv.akamaized.net/live/090823/smil:ristheyamerica.smil/playlist.m3u8#
 
 #EXTINF:-1 group-title="Hindi", Colors Cineplex
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8
+
+#EXTINF:-1 group-title="Hindi", Colors Mena
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/chunklist_b2628000.m3u8
 
 #EXTINF:-1 group-title="Hindi", Geo Kahani
 https://s3.ideationtec.live/GEO_Entertainment/GEO_Entertainment.m3u8
@@ -336,10 +345,10 @@ https://hls.sunmusic.live/hls/stream.m3u8#fb:M3U_World_4K
 https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/ts-eu-w1-n2/playlist/amg01243-xitenetworksint-hitsuk-samsunguk/playlist.m3u8
 
 #EXTINF:-1 group-title="Music", YRF Music
-https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/playlist/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
+https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/ts-eu-w1-n2/playlist/amg01412-xiaomiasia-yrfmusic-xiaomi/cb5739176573608c84c33878d1f24782847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a87e4cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7f6e05e468e38f2e0011e962e43fa83439fd501b2d1d65d8317d371f11799c4f88fd511d3e4245293738aa19d71581fbba43bf9eb5cb8dd96683d99622034713f8482a08e85b81b253938d9ecc2be1f937b23450df30619ba1299468872f20330a796932f84d7d4f44a5435aac51b452eb6ecb383f43b71cd0e630cd8af1128ca8c725646db6cd12e6158c2bda310f518cd7bd0b3c3e349643d0a9171a9a284a3a5daac59952485e3fc99364374ae65688970ad8064d725dc37fd804361147a4da39e5ad395997004221ed6ce0e8f532cb0d5ddd7844e239c34521ac970c957005bc9364775f162acc96b22da704acd1e15cf7519cc02f0b127f0e7fce00530ba978761f77de0b80f9da757f1236c1752fda26c6c444a7cc2e72958632e8d16b2a1bf8b1d3e09e2f3c2e9d31369574b707c38cbb3b73ecbf483437b31ce5c216c716a67b50cc466d205094d6efe17dda8066396444609e3b43449557c9cabe0d8d636abd364ff6ba9026b6ce4af271aeb149bd224508486c2/191/1920x1080_5876488/index.m3u8
 
 #EXTINF:-1 group-title="Music", Zoom TV
-https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+https://d2esfk1pb9cdob.cloudfront.net/chunklist_1.m3u8
 
 #EXTINF:-1 group-title="Music", Zoom
 https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
@@ -370,6 +379,9 @@ https://tvsen7.aynaott.com/disney/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Kids", Discovery Kids
 https://stream.ottplus.live/live/discovery_kids_abr/index.m3u8
+
+#EXTINF:-1 group-title="Kids", Discovery Family
+https://tvsen5.aynaott.com/discoveryfamily/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Kids", GOPAL BHAR 
 https://183.giatvcdn.com/giatvplayout7/giatv-212178/tracks-v1a1/mono.ts.m3u8
@@ -429,7 +441,7 @@ http://alvetv.com/moviebanglatv/8080/index.m3u8
 https://shd-amg-fast.edgenextcdn.net/tx012/1080p-d/index.m3u8
 
 #EXTINF:-1 group-title="Movies", Movies Sphere UK
-https://moviesphereuk-samsunguk.amagi.tv/480p-vtt/index.m3u8
+https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/ts-eu-w1-n2/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/cb5739176573608c84c33878d1f54082847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a87e4cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7acb75916d06da4b0011e962e43fa83439fd501ea88805c83408473f21dcc90f4dfd31983e4245293738aa19d71581fbba43bf9eb5cb8dd96683d99622034713f8482a08e85b81b253938d9ecc2be1f937b23450df30619ba1299468872f20330a796932f84d7d4f44a5435aac51b452eb6ecb383f43b71cd0e630cd8af1128ca8c725646db6cd12e6158c2bda310f518cd7bd0b3c3e349643d0a9171a9a284a3a5daac59952485e3fc99364374ae65688970ad8064d725dc37fd804361147a4da39e5ad395997004221ed6ce0e8f532cb0d5ddd7844e239c34521ac970c957005bc9364775f162acc96b22da704acd1e15cf7519cc02f0b127f0e7fce00530ba978761f77de0b80f9da757f1236c1752fda26c6c444a7cc2e72958632e8d16b2a1bf8b1d3e09e2f3c2e9d31369574b707c38cbb3b73ecbf483437b31ce5c216c716a67b50cc466d205094d6efe17dda8066396444609e3b43449557c9caae9d067b7759635c7b51ae4e720b6d576900bf8ca95d6491446/81/1280x720_3329040/index.m3u8
 
 #EXTINF:-1 group-title="Movies", NH Bolly Fix
 https://go.skym3u.dev/live/dc9166/dedc21a692839444b9d2baaf7943096c8e9c1270db4c3b3e311b968b8337ebc864e685b493f42da1aba229dd04108a8fe31a7a0164038cddf8a16cc1736b840f96e1a7ad353f70b45fadc9c3cefa1b28592db75b83fb89c12bdfbe68d4b4b9e93a3f10168b5240443aab3f3f72041b93c3c10a57ea46faee7ec9f0ccd44bae08ac3aee4b96e5f9a197ad89ee634b8d9b0ae02dc045afb2518bf18a6cb94fb836f29cf1c9435f87bc780999860ca28e0e72448ac3.m3u8?s=e9a759&id=82ae.m3u
@@ -457,6 +469,9 @@ http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98842.ts
 
 #EXTINF:-1 group-title="Movies", The Movie Club
 https://d2tiq0lnb179mp.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gp7rpz72nscfl/2a849a9c-960c-4d2c-a835-5f35b11574f5/4.m3u8
+
+#EXTINF:-1 group-title="Movies", Movie Thriller
+https://shd-amg-fast.edgenextcdn.net/tx012/1080p-d/index.m3u8
 
 #EXTINF:-1 group-title="Bangla", Zee Cinema
 https://j6nfugukcl.gpcdn.net/tile_5/1080p.m3u8
@@ -513,10 +528,13 @@ https://tvsen3.aynaott.com/7hm4TfVp/index.m3u8
 https://tvsen3.aynaott.com/7hm4TfVp/index.m3u8
 
 #EXTINF:-1 group-title="Documentary", History
-https://n18syndication.akamaized.net/bpk-tv/History_HD_NW18_MOB/output01/master.m3u8
+https://n18syndication.akamaized.net/bpk-tv/History_HD_NW18_MOB/output01/History_HD_NW18_MOB-audio_98835_eng=98800-video=2293600.m3u8
 
 #EXTINF:-1 group-title="Documentary", History Warfare
 https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Nowwebvtt.m3u8
+
+#EXTINF:-1 group-title="Documentary", Horse&Country
+https://sportstri-hncfree-sportstribal-rb7j8.amagi.tv/ts-us-w2-n1/playlist/sportstri-hncfree-sportstribal/4b5280a8-f319-11f1-aede-86d43a007d6d/68/1280x720_3572800/index.m3u8
 
 #EXTINF:-1 group-title="Documentary", INWILD 
 https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
@@ -526,6 +544,9 @@ https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/ts-eu-w1-n2/p
 
 #EXTINF:-1 group-title="Documentary", InTravel
 https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Documentary", InFast
+https://amg00861-terninternation-lifestyle-samsungau-kdlyy.amagi.tv/ts-eu-w1-n2/playlist/amg00861-terninternation-lifestyle-samsungau/cb5739176573608c84c33878d1f54082847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a87e4cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7ffb50f16d064f7b2011e962e4cfa83439fd501b3d386528312d727f240cf9ba48ad519d4e4245293738aa19d71581fbba43bf9eb5cb8dd96683d99622034713f8482a08e85b81b253938d9ecc2be1f937b23450df30619ba1299468872f20330a796932f84d7d4f44a5435aac51b452eb6ecb383f43b71cd0e630cd8af1128ca8c725646db6cd12e6158c2bda310f518cd7bd0b3c3e349643d0a9171a9a284a3a5daac59952485e3fc99364374ae65688970ad8064d725dc37fd804361147a4da39e5ad395997004221ed6ce0e8f532cb0d5ddd7844e239c34521ac970c957005bc9364775f162acc96b22da704acd1e15cf7519cc02f0b127f0e7fce00530ba978761f77de0b80f9da757f1236c1752fda26c6c444a7cc2e72958632e8d16b2a1bf8b1d3e09e2f3c2e9d31369574b707c38cbb3b73ecbf483437b31ce5c216c716a67b50cc466d205094d6efe17dda8066396444609e3b43449557c9cabe0d8d336ab876fff6ba90b79b19c34b633bae6a565d3aabc81fe/194/1920x1080_4716800/index.m3u8
 
 #EXTINF:-1 group-title="Documentary", Love Nature
 https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
@@ -551,8 +572,14 @@ https://tvsen3.aynaott.com/EJagkNL2/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Documentary", Travel XP
 https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/cbdf454a-70ac-41c9-b3fc-6eeab95baf71/2.m3u8
 
+#EXTINF:-1 group-title="Documentary", Travel Channel
+https://tvsen6.aynaott.com/travelxp/tracks-v1a1/mono.ts.m3u8
+
 #EXTINF:-1 group-title="Documentary", Wild Planet
 https://d1h8whhtg5u7om.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3u3ceovu5thv6/WildPlanet_GB.m3u8
+
+#EXTINF:-1 group-title="Documentary", Wild Earth
+https://dqga3jatxofgx.cloudfront.net/WildEarth1080.m3u8
 
 #EXTINF:-1 group-title="Documentary", 4K Travel
 https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8
@@ -580,6 +607,9 @@ https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
 
 #EXTINF:-1 group-title="Religion", Peace TV Bangla
 https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
+
+#EXTINF:-1 group-title="Religion", Sunnah TV 
+https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/SaudiSunnah-141/live/141H/chunks.m3u8?nimblesessionid=769156919
 
 #EXTINF:-1 group-title="Religion", Quran Live
 https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
@@ -630,7 +660,7 @@ https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8
 https://tvsen6.aynaott.com/beinsports/tracks-v1a1/mono.ts.m3u8?e=1784102515&token=67d5960a5b93b5cfcf562312b4627330&u=ee5437a7-c16b-4700-b317-a41b77d5cba9
 
 #EXTINF:-1 group-title="Sports", beIN SPORTS XTRA
-https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
+https://d9ssxzmclhfo4.cloudfront.net/bein_sports720p.m3u8
 
 #EXTINF:-1 group-title="Sports", Cricbuzz Live
 http://45.171.64.30:2000/play/a08m/42598763.m3u8
@@ -639,13 +669,16 @@ http://45.171.64.30:2000/play/a08m/42598763.m3u8
 https://drk6xq0vhn.gpcdn.net/live/euro_sports_hd_abr/index.m3u8
 
 #EXTINF:-1 group-title="Sports", Fox Sports Racing US
-http://ftcxowga.zyntras.top/iptv/XM896GLGDHY76Q/19144/index.m3u8
+https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports720p.m3u8
 
 #EXTINF:-1 group-title="Sports", Fox Sports 
 https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports720p.m3u8
 
 #EXTINF:-1 group-title="Sports", Fight Network
 https://amg00966-amg00966c10-amgplt0201.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00966-amg00966c10-amgplt0201/cb5739176573608c84c33878d1f54182847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a8704cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7f7e55413d96ca3b3011c9c2a40fa83439fd501ea87d7598312d374f740949aa38bd714d1e4245293738aa19d71581fbba43bf9eb5cb8dd96683d99622034713f8482a08e85b81b253938d9ecc2be1f937b23450df30619ba1299468872f20330a796932f84d7d4f44a5435aac51b452eb6ecb383f43b71cd0e630cd8af1128ca8c725646db6cd12e6158c2bda310f518cd7bd0b3c3e349643d0a9171a9a284a3a5daac59952485e3fc99364374ae65688970ad8064d725dc37fd804361147a4da39e5ad395997004221ed6ce0e8f532cb0d5ddd7844e239c34521ac970c957005bc9364775f162acc96b22da704acd1e15cf7519cc02f0b127f0e7fce00530ba978761f77de0b80f9da757ff236c1752fda26c6c444a7cc2e72958632e8d16b2a1bf8b1d3e09e2f3c2e9d31369574b707c38cbb3b73ecbf483437b31ce5c216c716a67b50cc466d205094d6efe17dda8066396444609e3b43449557c9cabe0d8d236ab8e12ac64a96896ace7702ac935f444cb25b7bf8493/195/1920x1080_4300000/index.m3u8
+
+#EXTINF:-1 group-title="Sports", Fuel TV
+https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/ts-us-e2-n1/playlist/rakutenAA-fueltvemeaen/cb5739176573608c84c33878d1f54182847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a87e4cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7ace40f108d6cf2e5011e962e42fa83439fd501b3818753834b8476a041989aa6ded617d0e4245293738aa19d71581fbba43bf9eb5cb8dd96683d99622034713f8482a08e85b81b253938d9ecc2be1f937b23450df30619ba1299468872f20330a796932f84d7d4f44a5435aac51b452eb6ecb383f43b71cd0e630cd8af1128ca8c725646db6cd12e6158c2bda310f518cd7bd0b3c3e349643d0a9171a9a284a3a5daac59952485e3fc99364374ae65688970ad8064d725dc37fd804361147a4da39e5ad395997004221ed6ce0e8f532cb0d5ddd7844e239c34521ac970c957005bc9364775f162acc96b22da704acd1e15cf7519cc02f0b127f0e7fce00530ba978761f77de0b80f9da757f1236c1752fda26c6c444a7cc2e72958632e8d16b2a1bf8b1d3e09e2f3c2e9d31369574b707c38cbb3b73ecbf483437b31ce5c216c716a67b50cc466d205094d6efe17dda8066396444609e3b43449557c9caae9d767b7579135c7b58cd57a6187607bd0398a1e11a0174d4b/86/1920x1080_4716800/index.m3u8
 
 #EXTINF:-1 group-title="Sports", ESPN
 https://tvsen5.aynaott.com/espn/tracks-v1a1/mono.ts.m3u8?e=1784102528&token=d701f3665e12964090ddd656a9a89c29&u=ee5437a7-c16b-4700-b317-a41b77d5cba9
@@ -674,6 +707,9 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v_720/index.m3u8
 #EXTINF:-1 group-title="Sports", Sony Ten 2
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q_720/index.m3u8
 
+#EXTINF:-1 group-title="Sports", Swerve Combat
+https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist_webvtt.m3u8
+
 #EXTINF:-1 group-title="Sports", T Sports HD
 https://tvsen5.aynaott.com/TnMn5kZz8/tracks-v1a1/mono.ts.m3u8
 
@@ -682,6 +718,9 @@ https://tvsen7.aynaott.com/rEBp38Ax/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Sports", Ten Sports
 http://45.171.64.30:2000/play/a08m/42598763.m3u8
+
+#EXTINF:-1 group-title="Sports", Tennis Channel
+https://amg01444-tennischannelth-tennischannelnl-samsungnl-x3dq1.amagi.tv/ts-eu-w1-n2/playlist/amg01444-tennischannelth-tennischannelnl-samsungnl/cb5739176573608c84c33878d1f54282847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a87e4cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7f9e65b138b6ea1e0011e962e42fa83439fd501b2d6d25e8315d322f916c9c3f38dd614d7e4245293738aa19d71581fbba43bf9eb5cb8dd96683d99622034713f8482a08e85b81b253938d9ecc2be1f937b23450df30619ba1299468872f20330a796932f84d7d4f44a5435aac51b452eb6ecb383f43b71cd0e630cd8af1128ca8c725646db6cd12e6158c2bda310f518cd7bd0b3c3e349643d0a9171a9a284a3a5daac59952485e3fc99364374ae65688970ad8064d725dc37fd804361147a4da39e5ad395997004221ed6ce0e8f532cb0d5ddd7844e239c34521ac970c957005bc9364775f162acc96b22da704acd1e15cf7519cc02f0b127f0e7fce00530ba978761f77de0b80f9da757f1236c1752fda26c6c444a7cc2e72958632e8d16b2a1bf8b1d3e09e2f3c2e9d31369574b707c38cbb3b73ecbf483437b31ce5c216c716a67b50cc466d205094d6efe17dda8066396444609e3b43449557c9cabe0d5df36abfb61ff6ba96c2997901ed768fcac499b240c2b24d5/148/subs-english-eng/subtitle.m3u8
 
 #EXTINF:-1 group-title="Sports", Willow Sports
 https://tvsen5.aynaott.com/willowhd/index.m3u8
@@ -692,6 +731,9 @@ https://rakutenaa-mainstreammediafreesportsintl-rakuten-t7dc0.amagi.tv/ts-eu-w1-
 #----------------------------
 # News
 #----------------------------
+#EXTINF:-1 group-title="News", ABC News
+https://tvsen6.aynaott.com/AbcNews/tracks-v1a1/mono.ts.m3u8
+
 #EXTINF:-1 group-title="News", ATN News
 https://tvsen6.aynaott.com/da6WMXAk/index.m3u8
 
