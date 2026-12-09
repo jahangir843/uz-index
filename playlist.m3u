@@ -72,7 +72,7 @@ https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
 https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8
 
 #EXTINF:-1 group-title="Bangla", Deepto TV
-https://nkafmbewiff.gpcdn.net/tile_6/360p.m3u8
+https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
 
 #EXTINF:-1 group-title="Bangla", Desh TV
 https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/tracks-v1a1/mono.ts.m3u8?e=1784102570&token=78b23c868a34420397be9c985d04db9b&u=ee5437a7-c16b-4700-b317-a41b77d5cba9
@@ -90,7 +90,7 @@ https://tvsen6.aynaott.com/EWDrV5QskgarZEUBb3pU/index.m3u8
 https://static.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/tracks-v1a1/mono.m3u8?wmsAuthSign=
 
 #EXTINF:-1 group-title="Bangla", Ekushey TV
-https://tvsen6.aynaott.com/y4mEVZNAbeNWTbd6Z2Pw/index.m3u8
+http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
 
 #EXTINF:-1 group-title="Bangla", Enter TV
 https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8
@@ -132,13 +132,13 @@ https://iptvbd.live/metv1080/1080.m3u8
 https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Bangla", NTV
-https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8
+https://tvsen5.aynaott.com/JHPxHAWonztVucyc4GzF/index.m3u8
 
 #EXTINF:-1 group-title="Bangla", NRB TV
 https://app.ncare.live/live-orgin/nrb-eu.stream/playlist.m3u8
 
 #EXTINF:-1 group-title="Bangla", Nagorik TV
-https://box.bbaria.net:8083/Nagorik_TV/tracks-v1a1/mono.m3u8
+https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Bangla", Nexus TV
 https://tvsen6.aynaott.com/Epm7WrFa/tracks-v1a1/mono.ts.m3u8
@@ -150,13 +150,13 @@ http://103.190.133.68:1935/news21live/live/playlist.m3u8
 https://fta.ektv.in/live/202/master.m3u8
 
 #EXTINF:-1 group-title="Bangla", RTV
-https://tvsen6.aynaott.com/rtv/tracks-v1a1/mono.ts.m3u8
+https://tvsen5.aynaott.com/ba47dHpDk3Se/index.m3u8
 
 #EXTINF:-1 group-title="Bangla", Rajdhani TV
 https://drk6xq0vhn.gpcdn.net/hls/rajdhani_tv_720/index.m3u8
 
 #EXTINF:-1 group-title="Bangla", Sanonda TV
-http://live-stream.amarbanglatv.in:8080/hls/sanandatv/2_1/index.m3u8?tkn=2475289263
+http://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8
 
 #EXTINF:-1 group-title="Bangla", Somoy TV
 https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
@@ -207,7 +207,7 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b19
 http://103.151.60.162:2122/play/a0f5/index.m3u8
 
 #EXTINF:-1 group-title="Indian Bangla", Zee Bangla HD
-https://tvsen6.aynaott.com/ZeeBangla/tracks-v1a1/mono.ts.m3u8
+https://yupptvcatchupire.yuppcdn.net/preview/zeebangla/2500.m3u8
 
 #EXTINF:-1 group-title="Indian Bangla", Zee Bangla Cinema
 https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z_720/index.m3u8
@@ -417,7 +417,7 @@ https://183.giatvcdn.com/giatvplayout7/giatv-212277/tracks-v1a1/mono.ts.m3u8
 # Movies
 #----------------------------
 #EXTINF:-1 group-title="Movies", AMC
-https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/2c76753e-a7e4-48e4-81af-e8412aef4af5/4.m3u8
+https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/playlist.m3u8
 
 #EXTINF:-1 group-title="Movies", Action Hollywood Movies
 https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
@@ -444,7 +444,7 @@ http://alvetv.com/moviebanglatv/8080/index.m3u8
 https://shd-amg-fast.edgenextcdn.net/tx012/1080p-d/index.m3u8
 
 #EXTINF:-1 group-title="Movies", Movies Sphere UK
-https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/ts-eu-w1-n2/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/cb5739176573608c84c33878d1f54082847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a87e4cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7acb75916d06da4b0011e962e43fa83439fd501ea88805c83408473f21dcc90f4dfd31983e4245293738aa19d71581fbba43bf9eb5cb8dd96683d99622034713f8482a08e85b81b253938d9ecc2be1f937b23450df30619ba1299468872f20330a796932f84d7d4f44a5435aac51b452eb6ecb383f43b71cd0e630cd8af1128ca8c725646db6cd12e6158c2bda310f518cd7bd0b3c3e349643d0a9171a9a284a3a5daac59952485e3fc99364374ae65688970ad8064d725dc37fd804361147a4da39e5ad395997004221ed6ce0e8f532cb0d5ddd7844e239c34521ac970c957005bc9364775f162acc96b22da704acd1e15cf7519cc02f0b127f0e7fce00530ba978761f77de0b80f9da757f1236c1752fda26c6c444a7cc2e72958632e8d16b2a1bf8b1d3e09e2f3c2e9d31369574b707c38cbb3b73ecbf483437b31ce5c216c716a67b50cc466d205094d6efe17dda8066396444609e3b43449557c9caae9d067b7759635c7b51ae4e720b6d576900bf8ca95d6491446/81/1280x720_3329040/index.m3u8
+https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8
 
 #EXTINF:-1 group-title="Movies", NH Bolly Fix
 https://go.skym3u.dev/live/dc9166/dedc21a692839444b9d2baaf7943096c8e9c1270db4c3b3e311b968b8337ebc864e685b493f42da1aba229dd04108a8fe31a7a0164038cddf8a16cc1736b840f96e1a7ad353f70b45fadc9c3cefa1b28592db75b83fb89c12bdfbe68d4b4b9e93a3f10168b5240443aab3f3f72041b93c3c10a57ea46faee7ec9f0ccd44bae08ac3aee4b96e5f9a197ad89ee634b8d9b0ae02dc045afb2518bf18a6cb94fb836f29cf1c9435f87bc780999860ca28e0e72448ac3.m3u8?s=e9a759&id=82ae.m3u
@@ -459,7 +459,7 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/in
 https://go.skym3u.dev/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/392089d2-cc27-4bed-a319-f4e4411ee361/5.m3u8
 
 #EXTINF:-1 group-title="Movies", South Station
-https://cc-yw7ztecy8do3q.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/40cf59ad-1b4c-4926-b09e-1a957ed97ce3/3.m3u8
+https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
 
 #EXTINF:-1 group-title="Movies", Sparkle Movies
 https://go.skym3u.dev/live/dc9166/9ae42933d0e0086450380e9c6f044e25b05d4e618d21156fcd75d4e4baf30b591696ba4e39093268afb2b592d07d07e6c0b5ca38096e3aa226e619b4d43b915070e1b143e2e848814504714eee97ecebfc1f652b11ef0f2dfdda8b448afa3198844976f451445d8ae2d019533ac9d375009f811a1b6953633ea5dba8cdfe83bb2101e18c59ab6b456e06b76886c4270a433d407ff749c5be98d58c1f6a208449277b9bb5cd5980531d14668a187b5a6962bda2ff0f0498ca0589c5dac219f34507127e57e6d122403b1ddc59f85893b983428080f32bd71b8c29cfd2a5709fff5e02.m3u8?s=e9a759&id=82ae.m3u
