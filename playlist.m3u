@@ -273,7 +273,7 @@ https://biostartvworld.xyz/api/key/aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsa
 # Music
 #----------------------------
 #EXTINF:-1 group-title="Music", B4U Music
-https://drk6xq0vhn.gpcdn.net/hls/b4u_music_720/index.m3u8
+https://streams.tangotv.in/B4UMUSIC/ORIGIN/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Music", Dhoom Music Bangla
 https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/index.m3u8
@@ -288,10 +288,10 @@ https://cc-3cyxq80qusspd.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73d
 https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Music", Music India
-https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8
+https://streams.tangotv.in/MUSICINDIA/ORIGIN/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Music", Mastiii
-https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
+https://mumbai-edge.smartplaytv.in/MastiMusic/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Music", Only Music
 https://biostartvworld.xyz/api/key/aHR0cHM6Ly9saXZlc3RyZWFtLnVubGltaXRlZGNkbi5jb20vb25seW11c2ljL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fE1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTguMC4wLjAgU2FmYXJpLzUzNy4zNnx8fHt9/mono.m3u8
@@ -312,9 +312,6 @@ https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/ts-eu-w1-n2/pla
 https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/ts-eu-w1-n2/playlist/amg01412-xiaomiasia-yrfmusic-xiaomi/cb5739176573608c84c33878d1f24782847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a87e4cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7f6e05e468e38f2e0011e962e43fa83439fd501b2d1d65d8317d371f11799c4f88fd511d3e4245293738aa19d71581fbba43bf9eb5cb8dd96683d99622034713f8482a08e85b81b253938d9ecc2be1f937b23450df30619ba1299468872f20330a796932f84d7d4f44a5435aac51b452eb6ecb383f43b71cd0e630cd8af1128ca8c725646db6cd12e6158c2bda310f518cd7bd0b3c3e349643d0a9171a9a284a3a5daac59952485e3fc99364374ae65688970ad8064d725dc37fd804361147a4da39e5ad395997004221ed6ce0e8f532cb0d5ddd7844e239c34521ac970c957005bc9364775f162acc96b22da704acd1e15cf7519cc02f0b127f0e7fce00530ba978761f77de0b80f9da757f1236c1752fda26c6c444a7cc2e72958632e8d16b2a1bf8b1d3e09e2f3c2e9d31369574b707c38cbb3b73ecbf483437b31ce5c216c716a67b50cc466d205094d6efe17dda8066396444609e3b43449557c9cabe0d8d636abd364ff6ba9026b6ce4af271aeb149bd224508486c2/191/1920x1080_5876488/index.m3u8
 
 #EXTINF:-1 group-title="Music", Zoom TV
-https://d2esfk1pb9cdob.cloudfront.net/chunklist_1.m3u8
-
-#EXTINF:-1 group-title="Music", Zoom
 https://d2esfk1pb9cdob.cloudfront.net/chunklist_0.m3u8
 
 #EXTINF:-1 group-title="Music", Zing
@@ -402,7 +399,7 @@ https://tvsen3.aynaott.com/u3NjUrny/tracks-v1a1/mono.ts.m3u8
 https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Bangla", Movie Bangla
-http://alvetv.com/moviebanglatv/8080/index.m3u8
+https://biostartvworld.xyz/api/key/aHR0cDovL2FwcDI0LmphZ29iZC5jb20uYmQvYzNWeWRtVnlYOFJwYkVVOU1pOHhOeTh5TUZERUVIR2NmUmd6UTZOVEFnZEVvYWVGemJGOTJZV3hJWlRPMFUwZXpOMUl6TXlmdmNFZHNFZmVEZUtpTmtWTjNQVE9tZEZzZVdSdGFXNTFhaVBoblBUSTIvbW92aWViYW5nbGFsaW5rMi5zdHJlYW0vdHJhY2tzLXYxYTEvbW9uby5tM3U4fHx8fHx8e30/mono.m3u8
 
 #EXTINF:-1 group-title="Movies", Movie Thriller
 https://shd-amg-fast.edgenextcdn.net/tx012/1080p-d/index.m3u8
@@ -411,7 +408,7 @@ https://shd-amg-fast.edgenextcdn.net/tx012/1080p-d/index.m3u8
 https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8
 
 #EXTINF:-1 group-title="Movies", NH Bolly Fix
-https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-r5hupcym5oehh/d9138127-096f-4571-9c68-5e45544f7fee/2.m3u8
+https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-r5hupcym5oehh/d47d1910-8862-4b83-a8a6-00ac11307859/0.m3u8
 
 #EXTINF:-1 group-title="Movies", Pocket Films
 https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/6408f97591ee7861ab0d4839eefdbbee/0.m3u8
@@ -425,17 +422,14 @@ https://go.skym3u.dev/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/producti
 #EXTINF:-1 group-title="Movies", South Station
 https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
 
-#EXTINF:-1 group-title="Movies", Sparkle Movies
-https://go.skym3u.dev/live/dc9166/9ae42933d0e0086450380e9c6f044e25b05d4e618d21156fcd75d4e4baf30b591696ba4e39093268afb2b592d07d07e6c0b5ca38096e3aa226e619b4d43b915070e1b143e2e848814504714eee97ecebfc1f652b11ef0f2dfdda8b448afa3198844976f451445d8ae2d019533ac9d375009f811a1b6953633ea5dba8cdfe83bb2101e18c59ab6b456e06b76886c4270a433d407ff749c5be98d58c1f6a208449277b9bb5cd5980531d14668a187b5a6962bda2ff0f0498ca0589c5dac219f34507127e57e6d122403b1ddc59f85893b983428080f32bd71b8c29cfd2a5709fff5e02.m3u8?s=e9a759&id=82ae.m3u
-
 #EXTINF:-1 group-title="Movies", Sony One Action
-https://go.skym3u.dev/live/dc9166/06aa79ab0cb83387455fa3e7d518a3f7af0263f53ce9eefb7e4ae43ae1b8f1537360d33ecaa6374295483f9ce6999e1e67b4bb8c83ef9c369b6e163367ed4e39205ac1e0743472f679285a16f109069a6cb9925007eb33666c1b73e0950520c6fa8b6e992d74984c406bdb4d2ecbd263bc4ec28f902106759cbb3b2ef8edf2039e8832e309eecbf72a5c7decad7186309d89499bb1af9827e7b930aa03b75ccff0b892c1473f1856ca8727c1a274ae3a2b4962afe05a1e3e3c364200ec5d89193182c8ee15aa0de0d86166eeb01ae1bcc084879070c005a54aeb999e0a57bffaef3a918db5134898e039cd3473ff2c.m3u8?s=e9a759&id=82ae.m3u
+https://biostartvworld.xyz/api/key/aHR0cHM6Ly9hcHAyNC5qYWdvYmQuY29tLmJkL2MzVnlkbVZ5WDhScGJFVTlNaTh4Tnk4eU1GREVFSEdjZlJnelE2TlRBZ2RFb2FlRnpiRjkyWVd4SVpUTzBVMGV6TjFJek15ZnZjRWRzRWZlRGVLaU5rVk4zUFRPbWRGc2VXUnRhVzUxYWlQaG5QVEkyL2F5bmEuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fHx8fHt9/mono.m3u8
 
 #EXTINF:-1 group-title="Movies", Star Movies
 http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/98842.ts
 
 #EXTINF:-1 group-title="Movies", The Movie Club
-https://d2tiq0lnb179mp.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gp7rpz72nscfl/2a849a9c-960c-4d2c-a835-5f35b11574f5/4.m3u8
+https://biostartvworld.xyz/api/key/aHR0cHM6Ly9hcHAyNC5qYWdvYmQuY29tLmJkL2MzVnlkbVZ5WDhScGJFVTlNaTh4Tnk4eU1GREVFSEdjZlJnelE2TlRBZ2RFb2FlRnpiRjkyWVd4SVpUTzBVMGV6TjFJek15ZnZjRWRzRWZlRGVLaU5rVk4zUFRPbWRGc2VXUnRhVzUxYWlQaG5QVEkyL2F5bmEuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fHx8fHt9/mono.m3u8
 
 #EXTINF:-1 group-title="Movies", Movie Thriller
 https://shd-amg-fast.edgenextcdn.net/tx012/1080p-d/index.m3u8
@@ -447,16 +441,16 @@ https://j6nfugukcl.gpcdn.net/tile_5/1080p.m3u8
 https://prod-linear-media.toffeelive.com/cdn/live/zee_bangla_cinema/playlist.m3u8?edge-cache-token=Expires=1792591230~Starts=1792587630~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiZGQzMjNhYmQtZDAyNS00OTQxLWIwMGItZjJlMTJlOTY3YzUxIn0~Signature=CrAjir93qyGjx_TWFHSQdI4hInR67YJk2LwKtT9gzzUqw5jk4kaq6FMWbctVzMaWxkYKqVT0y0mVZUoOwF4SCg
 
 #EXTINF:-1 group-title="Movies", &Pictures HD
-https://biostartvworld.xyz/api/key/aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbS9jZG4vbGl2ZS9hbmRwaWN0dXJlX2hkLzU3Ni81NzYubTN1OD9oZG50bD1FeHBpcmVzPTE3OTcwMDc1OTB-X0dPPUdlbmVyYXRlZH5VUkxQcmVmaXg9YUhSMGNITTZMeTl3Y205a0xXeHBibVZoY2kxdFpXUnBZUzUwYjJabVpXVnNhWFpsTG1OdmJRfkRhdGE9ZXlKemRXSnpZM0pwWW1WeVgybGtJam9pTVdZMVl6ZG1OREl0WldKa01pMDBabVV3TFdKbFlXSXROV001WlRJek1EYzNabUkxSW4wflNpZ25hdHVyZT1BVVoxS2hlRkxIRHhLV2Q3WkozSWVvYmhRdTNFS0FyUmVMaUZWUHd0ZHc5bU54NUV4T3RzNjBaaWNFZGFtVW5MWm5MZ1d6dHRSMGkxZWowWk83SEtBcGZlUmJJT3x8fG9raHR0cC80LjExLjB8fHx7fQ/576.m3u8
+https://biostartvworld.xyz/api/key/aHR0cHM6Ly9hcHAyNC5qYWdvYmQuY29tLmJkL2MzVnlkbVZ5WDhScGJFVTlNaTh4Tnk4eU1GREVFSEdjZlJnelE2TlRBZ2RFb2FlRnpiRjkyWVd4SVpUTzBVMGV6TjFJek15ZnZjRWRzRWZlRGVLaU5rVk4zUFRPbWRGc2VXUnRhVzUxYWlQaG5QVEkyL2F5bmEuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fHx8fHt9/mono.m3u8
 
 #EXTINF:-1 group-title="Movies", &TV HD
-https://biostartvworld.xyz/api/key/aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbS9jZG4vbGl2ZS9hbmRfdHZfaGQvNTc2LzU3Ni5tM3U4P2hkbnRsPUV4cGlyZXM9MTc5NzAwNzUzN35fR089R2VuZXJhdGVkflVSTFByZWZpeD1hSFIwY0hNNkx5OXdjbTlrTFd4cGJtVmhjaTF0WldScFlTNTBiMlptWldWc2FYWmxMbU52YlF-RGF0YT1leUp6ZFdKelkzSnBZbVZ5WDJsa0lqb2lNV1kxWXpkbU5ESXRaV0prTWkwMFptVXdMV0psWVdJdE5XTTVaVEl6TURjM1ptSTFJbjB-U2lnbmF0dXJlPUFVWjFLaGRfTFdKREszMUlORUYtS3V0QXAyYjNhNFBReU9qdnpfR2VES0Z6RGpKVWJFc3lNMUlwczd6RjBuRDVTN1hKUnM3SXYzeDVGU2hqc1MwU2xwTm5ua29FfHx8b2todHRwLzQuMTEuMHx8fHt9/576.m3u8
+https://biostartvworld.xyz/api/key/aHR0cHM6Ly9hcHAyNC5qYWdvYmQuY29tLmJkL2MzVnlkbVZ5WDhScGJFVTlNaTh4Tnk4eU1GREVFSEdjZlJnelE2TlRBZ2RFb2FlRnpiRjkyWVd4SVpUTzBVMGV6TjFJek15ZnZjRWRzRWZlRGVLaU5rVk4zUFRPbWRGc2VXUnRhVzUxYWlQaG5QVEkyL2F5bmEuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fHx8fHt9/mono.m3u8
 
 #----------------------------
 # Documentary / International
 #----------------------------
 #EXTINF:-1 group-title="Documentary", Animal Planet
-https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8
+https://biostartvworld.xyz/api/key/aHR0cHM6Ly9hcHAyNC5qYWdvYmQuY29tLmJkL2MzVnlkbVZ5WDhScGJFVTlNaTh4Tnk4eU1GREVFSEdjZlJnelE2TlRBZ2RFb2FlRnpiRjkyWVd4SVpUTzBVMGV6TjFJek15ZnZjRWRzRWZlRGVLaU5rVk4zUFRPbWRGc2VXUnRhVzUxYWlQaG5QVEkyL2F5bmEuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fHx8fHt9/mono.m3u8
 
 #EXTINF:-1 group-title="Documentary", Animal Planet HD
 https://tvsen3.aynaott.com/wpa56Uk3/tracks-v1a1/mono.ts.m3u8
@@ -480,7 +474,7 @@ http://media4.tripsmarter.com:1935/LiveTV/BTVHD/playlist.m3u8
 https://tvsen3.aynaott.com/Zht5VqBb/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Documentary", Discovery
-https://biostartvworld.xyz/api/key/aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbS9jZG4vbGl2ZS9kaXNjb3ZlcnlfaGQvNTc2LzU3Ni5tM3U4P2hkbnRsPUV4cGlyZXM9MTc5NzAwNzYxMH5fR089R2VuZXJhdGVkflVSTFByZWZpeD1hSFIwY0hNNkx5OXdjbTlrTFd4cGJtVmhjaTF0WldScFlTNTBiMlptWldWc2FYWmxMbU52YlF-RGF0YT1leUp6ZFdKelkzSnBZbVZ5WDJsa0lqb2lNV1kxWXpkbU5ESXRaV0prTWkwMFptVXdMV0psWVdJdE5XTTVaVEl6TURjM1ptSTFJbjB-U2lnbmF0dXJlPUFVWjFLaGVaSFFxcjk2LUVzTUZnTGdlcnNFNnJkLVd4TFRCQ0tZRkk2bWVFMU11UUhJUUo3eGRkZ1oyU3h5UFVSU1hjVGY1dnRyMDhUUF9NeDJ5bEZocWVfNEFKfHx8b2todHRwLzQuMTEuMHx8fHt9/576.m3u8
+https://biostartvworld.xyz/api/key/aHR0cHM6Ly9hcHAyNC5qYWdvYmQuY29tLmJkL2MzVnlkbVZ5WDhScGJFVTlNaTh4Tnk4eU1GREVFSEdjZlJnelE2TlRBZ2RFb2FlRnpiRjkyWVd4SVpUTzBVMGV6TjFJek15ZnZjRWRzRWZlRGVLaU5rVk4zUFRPbWRGc2VXUnRhVzUxYWlQaG5QVEkyL2F5bmEuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fHx8fHt9/mono.m3u8
 
 #EXTINF:-1 group-title="Documentary", Discovery Turbo
 https://tvsen3.aynaott.com/9tYGMmMS/tracks-v1a1/mono.ts.m3u8
@@ -498,7 +492,7 @@ https://tvsen3.aynaott.com/7hm4TfVp/index.m3u8
 https://n18syndication.akamaized.net/bpk-tv/History_HD_NW18_MOB/output01/History_HD_NW18_MOB-audio_98835_eng=98800-video=2293600.m3u8
 
 #EXTINF:-1 group-title="Documentary", History Warfare
-https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Nowwebvtt.m3u8
+https://biostartvworld.xyz/api/key/aHR0cHM6Ly9hcHAyNC5qYWdvYmQuY29tLmJkL2MzVnlkbVZ5WDhScGJFVTlNaTh4Tnk4eU1GREVFSEdjZlJnelE2TlRBZ2RFb2FlRnpiRjkyWVd4SVpUTzBVMGV6TjFJek15ZnZjRWRzRWZlRGVLaU5rVk4zUFRPbWRGc2VXUnRhVzUxYWlQaG5QVEkyL2F5bmEuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fHx8fHt9/mono.m3u8
 
 #EXTINF:-1 group-title="Documentary", Horse&Country
 https://sportstri-hncfree-sportstribal-rb7j8.amagi.tv/ts-us-w2-n1/playlist/sportstri-hncfree-sportstribal/4b5280a8-f319-11f1-aede-86d43a007d6d/68/1280x720_3572800/index.m3u8
@@ -540,7 +534,7 @@ https://tvsen6.aynaott.com/tlc_hd/tracks-v1a1/mono.ts.m3u8?e=1784102621&token=03
 https://tvsen3.aynaott.com/EJagkNL2/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Documentary", Travel XP
-https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/manifest/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/871a43bb-f095-4257-9b0f-68a6db434d58/1.m3u8
+https://biostartvworld.xyz/api/key/aHR0cHM6Ly9hcHAyNC5qYWdvYmQuY29tLmJkL2MzVnlkbVZ5WDhScGJFVTlNaTh4Tnk4eU1GREVFSEdjZlJnelE2TlRBZ2RFb2FlRnpiRjkyWVd4SVpUTzBVMGV6TjFJek15ZnZjRWRzRWZlRGVLaU5rVk4zUFRPbWRGc2VXUnRhVzUxYWlQaG5QVEkyL2F5bmEuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fHx8fHt9/mono.m3u8
 
 #EXTINF:-1 group-title="Documentary", Travel Channel
 https://tvsen6.aynaott.com/travelxp/tracks-v1a1/mono.ts.m3u8
@@ -576,10 +570,10 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
 
 #EXTINF:-1 group-title="Religion", Peace TV Bangla
-https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
+https://biostartvworld.xyz/api/key/aHR0cHM6Ly9hcHAyNC5qYWdvYmQuY29tLmJkL2MzVnlkbVZ5WDhScGJFVTlNaTh4Tnk4eU1GREVFSEdjZlJnelE2TlRBZ2RFb2FlRnpiRjkyWVd4SVpUTzBVMGV6TjFJek15ZnZjRWRzRWZlRGVLaU5rVk4zUFRPbWRGc2VXUnRhVzUxYWlQaG5QVEkyL2F5bmEuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fHx8fHt9/mono.m3u8
 
 #EXTINF:-1 group-title="Religion", Sunnah TV 
-https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/SaudiSunnah-141/live/141H/chunks.m3u8?nimblesessionid=769156919
+https://biostartvworld.xyz/api/key/aHR0cHM6Ly9hcHAyNC5qYWdvYmQuY29tLmJkL2MzVnlkbVZ5WDhScGJFVTlNaTh4Tnk4eU1GREVFSEdjZlJnelE2TlRBZ2RFb2FlRnpiRjkyWVd4SVpUTzBVMGV6TjFJek15ZnZjRWRzRWZlRGVLaU5rVk4zUFRPbWRGc2VXUnRhVzUxYWlQaG5QVEkyL2F5bmEuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fHx8fHt9/mono.m3u8
 
 #EXTINF:-1 group-title="Religion", Quran Live
 https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
@@ -624,16 +618,16 @@ https://live.samaa.tv/hls/samaatv/playlist.m3u8
 https://xumo-drct-ch812-n4996.fast.nbcuni.com/live/master.m3u8
 
 #EXTINF:-1 group-title="Sports", A Sports HD
-https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8
+https://biostartvworld.xyz/api/key/aHR0cHM6Ly9hcHAyNC5qYWdvYmQuY29tLmJkL2MzVnlkbVZ5WDhScGJFVTlNaTh4Tnk4eU1GREVFSEdjZlJnelE2TlRBZ2RFb2FlRnpiRjkyWVd4SVpUTzBVMGV6TjFJek15ZnZjRWRzRWZlRGVLaU5rVk4zUFRPbWRGc2VXUnRhVzUxYWlQaG5QVEkyL2F5bmEuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fHx8fHt9/mono.m3u8
 
 #EXTINF:-1 group-title="Sports", beIN Sports 1
-https://tvsen6.aynaott.com/beinsports/tracks-v1a1/mono.ts.m3u8?e=1784102515&token=67d5960a5b93b5cfcf562312b4627330&u=ee5437a7-c16b-4700-b317-a41b77d5cba9
+https://biostartvworld.xyz/api/key/aHR0cHM6Ly9hcHAyNC5qYWdvYmQuY29tLmJkL2MzVnlkbVZ5WDhScGJFVTlNaTh4Tnk4eU1GREVFSEdjZlJnelE2TlRBZ2RFb2FlRnpiRjkyWVd4SVpUTzBVMGV6TjFJek15ZnZjRWRzRWZlRGVLaU5rVk4zUFRPbWRGc2VXUnRhVzUxYWlQaG5QVEkyL2F5bmEuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fHx8fHt9/mono.m3u8
 
 #EXTINF:-1 group-title="Sports", beIN SPORTS XTRA
 https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlistR1080p.m3u8
 
 #EXTINF:-1 group-title="Sports", Cricbuzz Live
-https://biostartvworld.xyz/api/key/aHR0cHM6Ly9ub21hd25vaWpsLmdwY2RuLm5ldC9ha2FzaC9uaWtreS9wbGF5bGlzdC5tM3U4fHx8fHx8eyJjb29raWUiOiJFZGdlLVBvbGljeT1leUpUZEdGMFpXMWxiblFpT2x0N0lsSmxjMjkxY21ObElqb2lhSFIwY0hNNkx5OXZkM0pqYjNaamNuQjVMbWR3WTJSdUxtNWxkQzlpY0dzdGRIWXZLaUlzSWtOdmJtUnBkR2x2YmlJNmV5SkVZWFJsVEdWemMxUm9ZVzRpT25zaVJXUm5aVlJwYldVaU9qRTNPRGd5TlRNeU16ZDlmWDFkZlE7RWRnZS1TaWduYXR1cmU9VjNHNkdCaUEyTjZ3bE04YUxxZmRzdjFrT1c4WjFweEVaZ0w5R3dFdWlJcyJ9/playlist.m3u8
+https://biostartvworld.xyz/api/key/aHR0cHM6Ly9hcHAyNC5qYWdvYmQuY29tLmJkL2MzVnlkbVZ5WDhScGJFVTlNaTh4Tnk4eU1GREVFSEdjZlJnelE2TlRBZ2RFb2FlRnpiRjkyWVd4SVpUTzBVMGV6TjFJek15ZnZjRWRzRWZlRGVLaU5rVk4zUFRPbWRGc2VXUnRhVzUxYWlQaG5QVEkyL2F5bmEuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fHx8fHt9/mono.m3u8
 
 #EXTINF:-1 group-title="Sports", Euro Sports HD
 https://drk6xq0vhn.gpcdn.net/live/euro_sports_hd_abr/index.m3u8
@@ -654,7 +648,7 @@ https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/ts-us-e2-n1/playlist
 https://tvsen5.aynaott.com/espn/tracks-v1a1/mono.ts.m3u8?e=1784102528&token=d701f3665e12964090ddd656a9a89c29&u=ee5437a7-c16b-4700-b317-a41b77d5cba9
 
 #EXTINF:-1 group-title="Sports", NHL Network
-https://aegis-cloudfront-1.tubi.video/1f4cbb33-cb23-40ab-b54b-2965cc551b32/playlist1080p.m3u8
+https://biostartvworld.xyz/api/key/aHR0cHM6Ly9hcHAyNC5qYWdvYmQuY29tLmJkL2MzVnlkbVZ5WDhScGJFVTlNaTh4Tnk4eU1GREVFSEdjZlJnelE2TlRBZ2RFb2FlRnpiRjkyWVd4SVpUTzBVMGV6TjFJek15ZnZjRWRzRWZlRGVLaU5rVk4zUFRPbWRGc2VXUnRhVzUxYWlQaG5QVEkyL2F5bmEuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fHx8fHt9/mono.m3u8
 
 #EXTINF:-1 group-title="Sports", NBA TV
 https://cdn1.ayitistream.com/NBATV/index.m3u8
@@ -663,10 +657,10 @@ https://cdn1.ayitistream.com/NBATV/index.m3u8
 http://103.16.24.4:8083/4.m3u8
 
 #EXTINF:-1 group-title="Sports", Red Bull TV 
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+https://biostartvworld.xyz/api/key/aHR0cHM6Ly9hcHAyNC5qYWdvYmQuY29tLmJkL2MzVnlkbVZ5WDhScGJFVTlNaTh4Tnk4eU1GREVFSEdjZlJnelE2TlRBZ2RFb2FlRnpiRjkyWVd4SVpUTzBVMGV6TjFJek15ZnZjRWRzRWZlRGVLaU5rVk4zUFRPbWRGc2VXUnRhVzUxYWlQaG5QVEkyL2F5bmEuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fHx8fHt9/mono.m3u8
 
 #EXTINF:-1 group-title="Sports", Star Sports 1
-https://flussonic.defineatoz.com/Starsports1/tracks-v1a1/mono.m3u8
+https://biostartvworld.xyz/api/key/aHR0cHM6Ly9hcHAyNC5qYWdvYmQuY29tLmJkL2MzVnlkbVZ5WDhScGJFVTlNaTh4Tnk4eU1GREVFSEdjZlJnelE2TlRBZ2RFb2FlRnpiRjkyWVd4SVpUTzBVMGV6TjFJek15ZnZjRWRzRWZlRGVLaU5rVk4zUFRPbWRGc2VXUnRhVzUxYWlQaG5QVEkyL2F5bmEuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fHx8fHt9/mono.m3u8
 
 #EXTINF:-1 group-title="Sports", Star Sports 2
 https://tvsen7.aynaott.com/ssport2hd/index.m3u8
@@ -681,7 +675,7 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q_720/index.m3u8
 https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist_webvtt.m3u8
 
 #EXTINF:-1 group-title="Sports", T Sports HD
-https://tvsen5.aynaott.com/TnMn5kZz8/tracks-v1a1/mono.ts.m3u8
+https://biostartvworld.xyz/api/key/aHR0cHM6Ly9hcHAyNC5qYWdvYmQuY29tLmJkL2MzVnlkbVZ5WDhScGJFVTlNaTh4Tnk4eU1GREVFSEdjZlJnelE2TlRBZ2RFb2FlRnpiRjkyWVd4SVpUTzBVMGV6TjFJek15ZnZjRWRzRWZlRGVLaU5rVk4zUFRPbWRGc2VXUnRhVzUxYWlQaG5QVEkyL2F5bmEuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fHx8fHt9/mono.m3u8
 
 #EXTINF:-1 group-title="Sports", Tampad
 https://tvsen7.aynaott.com/rEBp38Ax/tracks-v1a1/mono.ts.m3u8
@@ -690,10 +684,10 @@ https://tvsen7.aynaott.com/rEBp38Ax/tracks-v1a1/mono.ts.m3u8
 https://biostartvworld.xyz/api/key/aHR0cHM6Ly9kcms2eHEwdmhuLmdwY2RuLm5ldC9obHMvdGVuX2NyaWNrZXRfaGRfNzIwL2luZGV4Lm0zdTh8fHxNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTIwLjAuMC4wIFNhZmFyaS81MzcuMzZ8fHx7fQ/index.m3u8
 
 #EXTINF:-1 group-title="Sports", Tennis Channel
-https://amg01444-tennischannelth-tennischannelnl-samsungnl-x3dq1.amagi.tv/ts-eu-w1-n2/playlist/amg01444-tennischannelth-tennischannelnl-samsungnl/cb5739176573608c84c33878d1f54282847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a87e4cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7f9e65b138b6ea1e0011e962e42fa83439fd501b2d6d25e8315d322f916c9c3f38dd614d7e4245293738aa19d71581fbba43bf9eb5cb8dd96683d99622034713f8482a08e85b81b253938d9ecc2be1f937b23450df30619ba1299468872f20330a796932f84d7d4f44a5435aac51b452eb6ecb383f43b71cd0e630cd8af1128ca8c725646db6cd12e6158c2bda310f518cd7bd0b3c3e349643d0a9171a9a284a3a5daac59952485e3fc99364374ae65688970ad8064d725dc37fd804361147a4da39e5ad395997004221ed6ce0e8f532cb0d5ddd7844e239c34521ac970c957005bc9364775f162acc96b22da704acd1e15cf7519cc02f0b127f0e7fce00530ba978761f77de0b80f9da757f1236c1752fda26c6c444a7cc2e72958632e8d16b2a1bf8b1d3e09e2f3c2e9d31369574b707c38cbb3b73ecbf483437b31ce5c216c716a67b50cc466d205094d6efe17dda8066396444609e3b43449557c9cabe0d5df36abfb61ff6ba96c2997901ed768fcac499b240c2b24d5/148/subs-english-eng/subtitle.m3u8
+https://biostartvworld.xyz/api/key/aHR0cHM6Ly9hcHAyNC5qYWdvYmQuY29tLmJkL2MzVnlkbVZ5WDhScGJFVTlNaTh4Tnk4eU1GREVFSEdjZlJnelE2TlRBZ2RFb2FlRnpiRjkyWVd4SVpUTzBVMGV6TjFJek15ZnZjRWRzRWZlRGVLaU5rVk4zUFRPbWRGc2VXUnRhVzUxYWlQaG5QVEkyL2F5bmEuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fHx8fHt9/mono.m3u8
 
 #EXTINF:-1 group-title="Sports", Willow Sports
-https://tvsen5.aynaott.com/willowhd/index.m3u8
+https://biostartvworld.xyz/api/key/aHR0cHM6Ly9hcHAyNC5qYWdvYmQuY29tLmJkL2MzVnlkbVZ5WDhScGJFVTlNaTh4Tnk4eU1GREVFSEdjZlJnelE2TlRBZ2RFb2FlRnpiRjkyWVd4SVpUTzBVMGV6TjFJek15ZnZjRWRzRWZlRGVLaU5rVk4zUFRPbWRGc2VXUnRhVzUxYWlQaG5QVEkyL2F5bmEuc3RyZWFtL3RyYWNrcy12MWExL21vbm8ubTN1OHx8fHx8fHt9/mono.m3u8
 
 #EXTINF:-1 group-title="Sports", WOF 1
 https://rakutenaa-mainstreammediafreesportsintl-rakuten-t7dc0.amagi.tv/ts-eu-w1-n2/playlist/rakutenAA-mainstreammediafreesportsintl-rakuten/cb5739176573608c84c33878d1f54182847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258a87e4cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7aeb45e4c8e3fa6e2011dc17e42fa83439fd501b3d281098341d774f31dc897f18b8214d7e4245293738aa19d71581fbba43bf9eb5cb8dd96683d99622034713f8482a08e85b81b253938d9ecc2be1f937b23450df30619ba1299468872f20330a796932f84d7d4f44a5435aac51b452eb6ecb383f43b71cd0e630cd8af1128ca8c725646db6cd12e6158c2bda310f518cd7bd0b3c3e349643d0a9171a9a284a3a5daac59952485e3fc99364374ae65688970ad8064d725dc37fd804361147a4da39e5ad395997004221ed6ce0e8f532cb0d5ddd7844e239c34521ac970c957005bc9364775f162acc96b22da704acd1e15cf7519cc02f0b127f0e7fce00530ba978761f77de0b80f9da757f1236c1752fda26c6c444a7cc2e72958632e8d16b2a1bf8b1d3e09e2f3c2e9d31369574b707c38cbb3b73ecbf483437b31ce5c216c716a67b50cc466d205094d6efe17dda8066396444609e3b43449557c9cabe0d2d236abd623a46ba9d97a8a6ead28e9a52f50bcbf60e1b5b4/135/848x480_1686360/index.m3u8
