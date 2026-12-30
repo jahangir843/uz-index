@@ -122,9 +122,6 @@ https://biostartvworld.xyz/api/key/aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsa
 #EXTINF:-1 group-title="Bangla", News 21 TV
 http://103.190.133.68:1935/news21live/live/playlist.m3u8
 
-#EXTINF:-1 group-title="Bangla", Rongeen TV
-https://fta.ektv.in/live/202/master.m3u8
-
 #EXTINF:-1 group-title="Bangla", RTV
 https://tvsen5.aynaott.com/ba47dHpDk3Sesdy/index.m3u8
 
@@ -149,12 +146,6 @@ https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8
 #EXTINF:-1 group-title="Indian Bangla", Enterr 10 Bangla
 https://live-bangla.akamaized.net/liveabr/playlist.m3u8
 
-#EXTINF:-1 group-title="Hindi", Epic TV
-https://d1fodel5fjpe8b.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/a080cff0-5900-4b2e-a7e2-bd2d0987baa4/0.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla", ETV Cinema
-https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-
 #EXTINF:-1 group-title="Indian Bangla", Jalsha Bangla TV
 https://dish.porosh.com.bd/hls/jalshabangla.m3u8
 
@@ -163,6 +154,9 @@ https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/ts-eu-w1-n2/pla
 
 #EXTINF:-1 group-title="Indian Bangla", R Plus Gold
 https://thelegitpro.in/pntv/rplusnews24x7/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+
+#EXTINF:-1 group-title="Bangla", Rongeen TV
+https://fta.ektv.in/live/202/master.m3u8
 
 #EXTINF:-1 group-title="Indian Bangla", Sony AATH
 https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
@@ -181,6 +175,12 @@ https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z_720/index.m3u
 #----------------------------
 #EXTINF:-1 group-title="Hindi", Amrita TV
 https://ddash74r36xqp.cloudfront.net/master.m3u8
+
+#EXTINF:-1 group-title="Hindi", Epic TV
+https://d1fodel5fjpe8b.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/a080cff0-5900-4b2e-a7e2-bd2d0987baa4/0.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla", ETV Cinema
+https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 
 #EXTINF:-1 group-title="Hindi", Color Reshtey
 https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/chunklist_b1928000.m3u8
@@ -407,9 +407,6 @@ https://biostartvworld.xyz/api/key/aHR0cHM6Ly9kcms2eHEwdmhuLmdwY2RuLm5ldC9obHMvY
 #----------------------------
 # Documentary / International
 #----------------------------
-#EXTINF:-1 group-title="Documentary", Animal Planet
-https://biostartvworld.xyz/api/key/aHR0cHM6Ly90dnNlbjMuYXluYW90dC5jb20vd3BhNTZVazMvdHJhY2tzLXYxYTEvbW9uby50cy5tM3U4fHx8TW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzE1OS4wLjAuMCBTYWZhcmkvNTM3LjM2fHx8e30/mono.ts.m3u8
-
 #EXTINF:-1 group-title="Documentary", Animal Planet HD
 https://tvsen3.aynaott.com/wpa56Uk3/index.m3u8
 
